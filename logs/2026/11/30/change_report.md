@@ -1,38 +1,44 @@
 # 变更报告 2026-11-30
 
-生成时间：2026-11-30 06:38:02
+生成时间：2026-11-30 22:54:21
 
 ---
 
 ## 直连模块
 
-- 原有规则数：111369
-- 新增规则数：0
+- 原有规则数：110786
+- 新增规则数：549
 - 过滤海外规则：944
-- 去重删除：262
-- 最终规则数：111369
+- 去重删除：257
+- 最终规则数：110786
 
 ## 代理模块
 
-- 原有规则数：48830
+- 原有规则数：48831
 - 新增规则数：0
 - 去重删除：3077
-- 最终规则数：48830
+- 最终规则数：48831
 
 ## 去广告模块
 
-- 原有规则数：243332
+- 原有规则数：245014
 - 新增规则数：0
-- 去重删除：865
-- 最终规则数：243332
+- 去重删除：1562
+- 最终规则数：245014
 
 ## 规则冲突检测
 
-检测到 16 组同域名策略冲突：
+检测到 18 组同域名策略冲突：
 
+- DOMAIN-SUFFIX:adashbc.ut.taobao.com
+  - DOMAIN-SUFFIX,adashbc.ut.taobao.com,REJECT
+  - DOMAIN-SUFFIX,adashbc.ut.taobao.com,REJECT-200
 - DOMAIN-SUFFIX:adashx.m.taobao.com
   - DOMAIN-SUFFIX,adashx.m.taobao.com,REJECT
   - DOMAIN-SUFFIX,adashx.m.taobao.com,REJECT-200
+- DOMAIN-SUFFIX:adashxgc.ut.taobao.com
+  - DOMAIN-SUFFIX,adashxgc.ut.taobao.com,REJECT
+  - DOMAIN-SUFFIX,adashxgc.ut.taobao.com,REJECT-200
 - DOMAIN-SUFFIX:amdc.m.taobao.com
   - DOMAIN-SUFFIX,amdc.m.taobao.com,REJECT
   - DOMAIN-SUFFIX,amdc.m.taobao.com,REJECT-200
@@ -54,51 +60,47 @@
 - DOMAIN-SUFFIX:imasdk.googleapis.com
   - DOMAIN-SUFFIX,imasdk.googleapis.com,REJECT
   - DOMAIN-SUFFIX,imasdk.googleapis.com,REJECT-DICT
-- DOMAIN-SUFFIX:iyes.youku.com
-  - DOMAIN-SUFFIX,iyes.youku.com,REJECT
-  - DOMAIN-SUFFIX,iyes.youku.com,REJECT-200
-- DOMAIN-SUFFIX:lf-static.tiktokpangle-cdn-us.com
-  - DOMAIN-SUFFIX,lf-static.tiktokpangle-cdn-us.com,REJECT
-  - DOMAIN-SUFFIX,lf-static.tiktokpangle-cdn-us.com,REJECT-200
 ## 父子域冲突检测
 
-检测到 13 组父子域冲突：
+检测到 10 组父子域冲突：
 
-- DOMAIN adashbc.ut.taobao.com (REJECT) 被 DOMAIN-SUFFIX adashbc.ut.taobao.com (REJECT-200) 覆盖
-- DOMAIN adashxgc.ut.taobao.com (REJECT) 被 DOMAIN-SUFFIX adashxgc.ut.taobao.com (REJECT-200) 覆盖
 - DOMAIN bootpreload.uve.weibo.com (REJECT) 被 DOMAIN-SUFFIX bootpreload.uve.weibo.com (REJECT-200) 覆盖
 - DOMAIN cnlogs.umeng.com (REJECT) 被 DOMAIN-SUFFIX cnlogs.umeng.com (REJECT-DICT) 覆盖
 - DOMAIN mssdk.volces.com (REJECT) 被 DOMAIN-SUFFIX mssdk.volces.com (REJECT-DICT) 覆盖
 - DOMAIN resolve.umeng.com (REJECT) 被 DOMAIN-SUFFIX resolve.umeng.com (REJECT-DICT) 覆盖
 - DOMAIN sdk-track.66mobi.com (REJECT) 被 DOMAIN-SUFFIX sdk-track.66mobi.com (REJECT-DICT) 覆盖
-- DOMAIN sdk.1rtb.net (REJECT) 被 DOMAIN-SUFFIX sdk.1rtb.net (REJECT-DICT) 覆盖
 - DOMAIN sdkapp.uve.weibo.com (REJECT) 被 DOMAIN-SUFFIX sdkapp.uve.weibo.com (REJECT-DICT) 覆盖
 - DOMAIN smartad.10010.com (REJECT) 被 DOMAIN-SUFFIX smartad.10010.com (REJECT-200) 覆盖
+- DOMAIN success.ctobsnssdk.com (REJECT) 被 DOMAIN-SUFFIX ctobsnssdk.com (REJECT-DICT) 覆盖
+- DOMAIN ulogs.umeng.com (REJECT) 被 DOMAIN-SUFFIX ulogs.umeng.com (REJECT-DICT) 覆盖
+- DOMAIN utoken.umeng.com (REJECT) 被 DOMAIN-SUFFIX utoken.umeng.com (REJECT-DICT) 覆盖
 ## 质量检查
 
 发现 6 条异常规则：
 
-- ('DOMAIN-SUFFIX,IP-CIDR,159.89.204.203/32,no-resolve,PROXY', "策略 '159.89.204.203/32' 不合法")
-- ('DOMAIN-SUFFIX,IP-CIDR,64.23.132.171/32,no-resolve,PROXY', "策略 '64.23.132.171/32' 不合法")
 - ('DOMAIN-SUFFIX,IP-CIDR,143.198.200.27/32,no-resolve,PROXY', "策略 '143.198.200.27/32' 不合法")
-- ('DOMAIN-SUFFIX,IP-CIDR,24.199.123.28/32,no-resolve,PROXY', "策略 '24.199.123.28/32' 不合法")
-- ('DOMAIN-SUFFIX,IP-CIDR,45.76.214.191/32,no-resolve,PROXY', "策略 '45.76.214.191/32' 不合法")
 - ('DOMAIN-SUFFIX,OMAIN-SUFFIX,BING.NET,PROXY', "策略 'BING.NET' 不合法")
+- ('DOMAIN-SUFFIX,IP-CIDR,45.76.214.191/32,no-resolve,PROXY', "策略 '45.76.214.191/32' 不合法")
+- ('DOMAIN-SUFFIX,IP-CIDR,64.23.132.171/32,no-resolve,PROXY', "策略 '64.23.132.171/32' 不合法")
+- ('DOMAIN-SUFFIX,IP-CIDR,24.199.123.28/32,no-resolve,PROXY', "策略 '24.199.123.28/32' 不合法")
+- ('DOMAIN-SUFFIX,IP-CIDR,159.89.204.203/32,no-resolve,PROXY', "策略 '159.89.204.203/32' 不合法")
 ## 规则源健康状态
 
-- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module (成功 193, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module (成功 193, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule (成功 193, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/refs/heads/main/sr_app_ad.module (成功 193, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/refs/heads/main/modules/startingad.module (成功 193, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module (成功 193, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/refs/heads/main/modules/%E6%B5%8B%E8%AF%95.module (成功 193, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneAntiAds.list (成功 193, 失败 0, 连续失败 0)
-- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_top500_banlist_ad.conf (成功 32, 失败 0, 连续失败 0)
-- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf (成功 32, 失败 0, 连续失败 0)
-- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf (成功 32, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module (成功 194, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module (成功 194, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule (成功 194, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/refs/heads/main/sr_app_ad.module (成功 194, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/refs/heads/main/modules/startingad.module (成功 194, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module (成功 194, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/refs/heads/main/modules/%E6%B5%8B%E8%AF%95.module (成功 194, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneAntiAds.list (成功 194, 失败 0, 连续失败 0)
+- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_top500_banlist_ad.conf (成功 33, 失败 0, 连续失败 0)
+- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf (成功 33, 失败 0, 连续失败 0)
+- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf (成功 33, 失败 0, 连续失败 0)
 - ✅ https://yfamilys.com/module/AdBlock.module (成功 32, 失败 0, 连续失败 0)
 - ✅ https://yfamilys.com/module/adultraplus.module (成功 32, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/AdBlock.module (成功 1, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/adultraplus.module (成功 1, 失败 0, 连续失败 0)
 ## DNS 泄漏风险
 
 - **高风险 - 直连海外域名**
