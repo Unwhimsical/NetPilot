@@ -213,6 +213,22 @@ def is_dangerous_hostname(hostname):
     low = hostname.lower()
     return any(k in low for k in DANGEROUS_HOSTNAME_KEYWORDS)
 
+_MITM_HOSTNAME_RE = re.compile(r'^(\*\.)?[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?(\.[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?)+$')
+_IPV4_HOSTNAME_RE = re.compile(r'^(\d{1,3}\.){3}\d{1,3}$')
+
+def is_valid_mitm_hostname(hostname):
+    """校验 MITM 解密域名格式（2026-11-30 瘦身 A）。
+
+    合法：普通域名，或 *. 开头的单层通配（如 *.example.com）。
+    拦截：纯 IP / IPv6、星号不在最前面（如 p*.x.com、*.x.*）、问号、
+    首尾带 -/. 等永远匹配不上的脏数据。上游名单原样并进来时不校验，
+    这些脏数据会一直攒着，实测线上 624 个里有 52 个。
+    """
+    h = hostname.strip()
+    if not h or ' ' in h or _IPV4_HOSTNAME_RE.match(h):
+        return False
+    return bool(_MITM_HOSTNAME_RE.match(h))
+
 def scan_js_content(js_content):
     risks = []
     for pattern in DANGEROUS_JS_PATTERNS:
@@ -1165,6 +1181,7 @@ def main():
     sorted_direct_rules = []
     sorted_proxy_rules = []
     sorted_reject_rules = []
+    direct_health_ok = False
 
     direct_stats = {}
     proxy_stats = {}
@@ -1415,6 +1432,10 @@ def main():
     merged_reject_rules = merge_unique(original_reject_rules, new_reject_rules)
     merged_rewrites = merge_unique(original_rewrites, new_rewrites)
     merged_scripts = merge_unique(original_scripts, new_scripts)
+    # 2026-11-30 瘦身 A：脚本全量去重。merge_unique 只拦“新”重复，不清旧文件里
+    # 已有的重复（实测线上 7,845 行里 7,455 行逐字重复），这里对合并结果整体去重，
+    # 既一次性清理旧重复，也防以后复发。
+    merged_scripts = list(dict.fromkeys(merged_scripts))
 
     # 白名单豁免
     merged_proxy_rules, whitelist_removed_proxy = filter_by_whitelist(merged_proxy_rules, direct_whitelist_dict, "代理规则")
@@ -1576,8 +1597,12 @@ def main():
     filtered_hostnames = []
     sensitive_removed = []
     dangerous_domains = []
+    invalid_hostnames = []
 
     for h in candidate_hostnames:
+        if not is_valid_mitm_hostname(h):
+            invalid_hostnames.append(h)
+            continue
         if h in blacklisted_hostnames:
             continue
         if is_sensitive_hostname(h):
@@ -1612,6 +1637,16 @@ def main():
         log_lines.append("```")
         log_lines.append("</details>\n")
 
+    if invalid_hostnames:
+        log_lines.append("## 🧹 解密域名格式清理（瘦身 A）\n")
+        log_lines.append("**原因**：这些不是合法域名格式（纯 IP、IPv6、星号位置不对、含问号等），解密匹配永远命中不了，已从解密列表移除。\n")
+        log_lines.append("<details>")
+        log_lines.append(f"<summary>展开查看被清理的解密域名（共 {len(invalid_hostnames)} 个）</summary>\n")
+        log_lines.append("```")
+        log_lines.extend([h for h in invalid_hostnames])
+        log_lines.append("```")
+        log_lines.append("</details>\n")
+
     new_dangerous = [d for d in dangerous_domains if d not in existing_flagged]
     if new_dangerous:
         log_lines.append(f"## ⚠️ 新发现危险域名（共 {len(new_dangerous)} 个，默认保留）\n")
@@ -1627,6 +1662,9 @@ def main():
     download_log = []
     script_blacklist = set()
     updated_scripts = localize_scripts(merged_scripts, LOCAL_JS_DIR, download_log, script_blacklist)
+    # 2026-11-30 瘦身 A（补）：本地化会把不同原始地址、内容相同的脚本指向同一个本地
+    # 文件，输出行可能再次撞成一样的，这里再去重一次，保证写盘的脚本行行行不同。
+    updated_scripts = list(dict.fromkeys(updated_scripts))
     if download_log:
         log_lines.append("## JS 脚本本地化\n")
         log_lines.append("<details>")
@@ -1669,6 +1707,54 @@ def main():
         print("Shield module written with merged content (proxy + adblock separated).")
     else:
         log_lines.append("⚠️ Shield 模块健康检查未通过，已保留原文件\n")
+
+    # ===== Direct 影子规则清理（2026-11-30 瘦身 A）=====
+    # Shield 模块排在 Direct 上面先命中：同一个（类型，域名）在 Shield 里已有不同
+    # 策略时，Direct 里那条永远走不到，是死规则。这里用本轮最终的 Shield 规则集
+    # 过滤 Direct，删掉后重写 Direct 文件，并同步更新计数（下游 DNS 检测、README
+    # 与统计都用过滤后的数字）。两个模块都通过健康检查才动，免得用没落盘的规则集
+    # 误删。
+    shadow_removed = []
+    if shield_health_ok and direct_health_ok and sorted_direct_rules and (sorted_proxy_rules or sorted_reject_rules):
+        shield_policy = {}
+        for _r in sorted_proxy_rules + sorted_reject_rules:
+            _parts = _r.split(',')
+            if len(_parts) >= 3:
+                shield_policy[(_parts[0], _parts[1].strip().lower())] = _parts[-1].strip().upper()
+        kept_direct = []
+        for _rule in sorted_direct_rules:
+            _p = _rule.split(',')
+            if len(_p) >= 3:
+                _key = (_p[0], _p[1].strip().lower())
+                if _key in shield_policy and shield_policy[_key] != _p[-1].strip().upper():
+                    shadow_removed.append(_rule)
+                    continue
+            kept_direct.append(_rule)
+        if shadow_removed:
+            sorted_direct_rules = sort_rules(kept_direct)
+            direct_stats['final'] = len(sorted_direct_rules)
+            direct_parts = [
+                "#!name=NetPilot Direct",
+                f"#!desc=直连规则总数: {len(sorted_direct_rules)}",
+                "# 描述：国内直连规则，自动更新",
+                f"# 更新时间: {current_time}",
+                f"# 直连规则总数: {len(sorted_direct_rules)}",
+                "[Rule]"
+            ]
+            direct_parts.append("\n".join(sorted_direct_rules))
+            direct_parts.append("GEOIP,CN,DIRECT")
+            direct_module = "\n\n".join(direct_parts) + "\n"
+            with open(DIRECT_MODULE_PATH, 'w', encoding='utf-8') as f:
+                f.write(direct_module)
+            log_lines.append(f"### 🧹 Direct 影子规则清理（共 {len(shadow_removed)} 条）\n")
+            log_lines.append("**原因**：这些域名在 Shield 里已有不同策略的同类型规则，Shield 排在上面先命中，Direct 里这条永远走不到。\n")
+            log_lines.append("<details>")
+            log_lines.append(f"<summary>展开查看被清理的影子规则（{len(shadow_removed)} 条）</summary>\n")
+            log_lines.append("```")
+            log_lines.extend(shadow_removed)
+            log_lines.append("```")
+            log_lines.append("</details>\n")
+            print(f"Removed {len(shadow_removed)} shadowed Direct rules.")
 
     independent_log = []
     for filename, url in UPSTREAM_JS_SOURCES.items():
