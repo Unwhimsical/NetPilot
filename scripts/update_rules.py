@@ -36,9 +36,11 @@ UPSTREAM_MODULE_SOURCES = {
         "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneAntiAds.list",
         # johnshall Shadowrocket-ADBlock-Rules-Forever（2026-11-15 加入）：仅去广告
         "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf",
-        # yfamilys.com（2026-11-15 加入）：注意只能用模块直链，索引页 https://yfamilys.com/shadowrocket 是 HTML、同步不到规则
-        "https://yfamilys.com/module/AdBlock.module",
-        "https://yfamilys.com/module/adultraplus.module",
+        # yfamilys.com（2026-11-15 加入）：原站 Cloudflare 拦 GitHub Actions 出口 IP，
+        # 只能拉到验证页；2026-11-30 起改读仓库里的副本 modules/vendor/yfamilys/，
+        # 副本每月 1 号由本鲸从原站拉最新版刷新。注意只能用模块直链。
+        "https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/AdBlock.module",
+        "https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/adultraplus.module",
     ],
 }
 
