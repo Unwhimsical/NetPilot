@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48678
+# 条目数：48679
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -3110,6 +3110,7 @@ payload:
   - 'DOMAIN-SUFFIX,alibabacloud.com.my'
   - 'DOMAIN-SUFFIX,alibabacloud.com.sg'
   - 'DOMAIN-SUFFIX,alibabacloud.com.tw'
+  - 'DOMAIN-SUFFIX,alibabacloudsso.com'
   - 'DOMAIN-SUFFIX,alice.xfu.jp'
   - 'DOMAIN-SUFFIX,alicloud.com'
   - 'DOMAIN-SUFFIX,aliengu.com'
