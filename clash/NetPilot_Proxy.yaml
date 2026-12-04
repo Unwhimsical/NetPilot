@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48681
+# 条目数：48684
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -30123,6 +30123,7 @@ payload:
   - 'DOMAIN-SUFFIX,paywb.com'
   - 'DOMAIN-SUFFIX,paywb.ru'
   - 'DOMAIN-SUFFIX,payypal.com'
+  - 'DOMAIN-SUFFIX,payzonaecom.com'
   - 'DOMAIN-SUFFIX,pb-track.com'
   - 'DOMAIN-SUFFIX,pbabes.com'
   - 'DOMAIN-SUFFIX,pbassociates.biz'
@@ -32130,6 +32131,7 @@ payload:
   - 'DOMAIN-SUFFIX,qdc.co.id'
   - 'DOMAIN-SUFFIX,qdiehzz7.me'
   - 'DOMAIN-SUFFIX,qg222.com'
+  - 'DOMAIN-SUFFIX,qgcmz.com'
   - 'DOMAIN-SUFFIX,qgirl.com.tw'
   - 'DOMAIN-SUFFIX,qha.com.tr'
   - 'DOMAIN-SUFFIX,qhigh.com'
@@ -46636,6 +46638,7 @@ payload:
   - 'DOMAIN-SUFFIX,xn--sjqr38j.com'
   - 'DOMAIN-SUFFIX,xn--tfr036ez7d.com'
   - 'DOMAIN-SUFFIX,xn--ting-toa.se'
+  - 'DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com'
   - 'DOMAIN-SUFFIX,xn--tkry91n.com'
   - 'DOMAIN-SUFFIX,xn--u2u927b.com'
   - 'DOMAIN-SUFFIX,xn--ubt498knmf.com'
