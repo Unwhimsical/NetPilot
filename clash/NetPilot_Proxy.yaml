@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48679
+# 条目数：48681
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -39892,6 +39892,7 @@ payload:
   - 'DOMAIN-SUFFIX,viber.com'
   - 'DOMAIN-SUFFIX,viber.it'
   - 'DOMAIN-SUFFIX,viber.me'
+  - 'DOMAIN-SUFFIX,vibes.ai'
   - 'DOMAIN-SUFFIX,vicky2001.com'
   - 'DOMAIN-SUFFIX,vicon.box.com'
   - 'DOMAIN-SUFFIX,victimsofcommunism.org'
@@ -47463,6 +47464,7 @@ payload:
   - 'DOMAIN-SUFFIX,yc9d.vbg.lol'
   - 'DOMAIN-SUFFIX,yccdn.ru'
   - 'DOMAIN-SUFFIX,yclients.com'
+  - 'DOMAIN-SUFFIX,yclients.ru'
   - 'DOMAIN-SUFFIX,ycmmndojtgkz.629659.xyz'
   - 'DOMAIN-SUFFIX,ycombinator.com'
   - 'DOMAIN-SUFFIX,ycsxjd.icu'
