@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48684
+# 条目数：48686
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -29410,6 +29410,7 @@ payload:
   - 'DOMAIN-SUFFIX,openai-api.arkoselabs.com'
   - 'DOMAIN-SUFFIX,openai.com'
   - 'DOMAIN-SUFFIX,openai.org'
+  - 'DOMAIN-SUFFIX,openaimerge.com'
   - 'DOMAIN-SUFFIX,openaked.com'
   - 'DOMAIN-SUFFIX,openamt.com'
   - 'DOMAIN-SUFFIX,openapiplatform.com'
@@ -34010,6 +34011,7 @@ payload:
   - 'DOMAIN-SUFFIX,search.snopyta.org'
   - 'DOMAIN-SUFFIX,search.tommy-tran.com'
   - 'DOMAIN-SUFFIX,search.xxx'
+  - 'DOMAIN-SUFFIX,searchgpt.com'
   - 'DOMAIN-SUFFIX,searchlightpictures.com'
   - 'DOMAIN-SUFFIX,searx.ankha.ac'
   - 'DOMAIN-SUFFIX,searx.be'
