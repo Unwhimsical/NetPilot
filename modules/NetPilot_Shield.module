@@ -1,14 +1,14 @@
 #!name=NetPilot Shield
 
-#!desc=代理规则: 48837 ｜ 去广告规则: 250231
+#!desc=代理规则: 48839 ｜ 去广告规则: 250240
 
 # 描述：代理分流 + 去广告模块，自动更新
 
-# 更新时间: 2026-12-05 07:05:47 北京时间
+# 更新时间: 2026-12-05 20:54:42 北京时间
 
-# 代理规则总数: 48837
+# 代理规则总数: 48839
 
-# 去广告规则总数: 250231
+# 去广告规则总数: 250240
 
 [Rule]
 
@@ -29401,6 +29401,7 @@ DOMAIN-SUFFIX,open.firstory.me,PROXY
 DOMAIN-SUFFIX,openai-api.arkoselabs.com,PROXY
 DOMAIN-SUFFIX,openai.com,PROXY
 DOMAIN-SUFFIX,openai.org,PROXY
+DOMAIN-SUFFIX,openaimerge.com,PROXY
 DOMAIN-SUFFIX,openaked.com,PROXY
 DOMAIN-SUFFIX,openamt.com,PROXY
 DOMAIN-SUFFIX,openapiplatform.com,PROXY
@@ -34001,6 +34002,7 @@ DOMAIN-SUFFIX,search.rhscz.eu,PROXY
 DOMAIN-SUFFIX,search.snopyta.org,PROXY
 DOMAIN-SUFFIX,search.tommy-tran.com,PROXY
 DOMAIN-SUFFIX,search.xxx,PROXY
+DOMAIN-SUFFIX,searchgpt.com,PROXY
 DOMAIN-SUFFIX,searchlightpictures.com,PROXY
 DOMAIN-SUFFIX,searx.ankha.ac,PROXY
 DOMAIN-SUFFIX,searx.be,PROXY
@@ -64296,6 +64298,7 @@ DOMAIN-SUFFIX,almonermothery.cfd,REJECT
 DOMAIN-SUFFIX,almonrygallize.shop,REJECT
 DOMAIN-SUFFIX,almosesnick.com,REJECT
 DOMAIN-SUFFIX,almostextrudingmanhood.com,REJECT
+DOMAIN-SUFFIX,almostunited.com,REJECT
 DOMAIN-SUFFIX,almsmencatclawbindery.cyou,REJECT
 DOMAIN-SUFFIX,almsmenwingers.cyou,REJECT
 DOMAIN-SUFFIX,almssordorkidskin.cfd,REJECT
@@ -76858,6 +76861,7 @@ DOMAIN-SUFFIX,bison.ainslieart.com,REJECT
 DOMAIN-SUFFIX,bison.joshhanley.com.au,REJECT
 DOMAIN-SUFFIX,bison.stuffmatic.com,REJECT
 DOMAIN-SUFFIX,bison.weitweit.at,REJECT
+DOMAIN-SUFFIX,bisontanks.com,REJECT
 DOMAIN-SUFFIX,bisporegunja.qpon,REJECT
 DOMAIN-SUFFIX,bisrtb.vidazoo.com,REJECT
 DOMAIN-SUFFIX,bissonmist.qpon,REJECT
@@ -81744,6 +81748,7 @@ DOMAIN-SUFFIX,cantigasheep.qpon,REJECT
 DOMAIN-SUFFIX,cantletlanific.com,REJECT
 DOMAIN-SUFFIX,cantonsaunt.cfd,REJECT
 DOMAIN-SUFFIX,cantorspaver.com,REJECT
+DOMAIN-SUFFIX,cantpass.com,REJECT
 DOMAIN-SUFFIX,cantripobliges.com,REJECT
 DOMAIN-SUFFIX,cantseeme.dapper.agency,REJECT
 DOMAIN-SUFFIX,canttouchme.adsimpact.nl,REJECT
@@ -87413,6 +87418,7 @@ DOMAIN-SUFFIX,co5r3bi.ny3eyunlbmke866c5yq.cyou,REJECT
 DOMAIN-SUFFIX,co8386c3.eulerian.io,REJECT
 DOMAIN-SUFFIX,co932.coloradopolitics.com,REJECT
 DOMAIN-SUFFIX,coachingalerts.com,REJECT
+DOMAIN-SUFFIX,coachingprep.com,REJECT
 DOMAIN-SUFFIX,coactorchantor.com,REJECT
 DOMAIN-SUFFIX,coaevalskyful.cfd,REJECT
 DOMAIN-SUFFIX,coaidtaxiing.cyou,REJECT
@@ -91132,6 +91138,7 @@ DOMAIN-SUFFIX,croakglanceskier.com,REJECT
 DOMAIN-SUFFIX,croakyremuda.qpon,REJECT
 DOMAIN-SUFFIX,crocbrash.cfd,REJECT
 DOMAIN-SUFFIX,croccaird.shop,REJECT
+DOMAIN-SUFFIX,crochetboxes.com,REJECT
 DOMAIN-SUFFIX,crochetdivas.com,REJECT
 DOMAIN-SUFFIX,crocinealibies.shop,REJECT
 DOMAIN-SUFFIX,crockadilla.com,REJECT
@@ -101626,6 +101633,7 @@ DOMAIN-SUFFIX,dataflow.mdrncapital.com,REJECT
 DOMAIN-SUFFIX,datafvrtxiwoe.com,REJECT
 DOMAIN-SUFFIX,dataga.diviandtamarijnaruba.com,REJECT
 DOMAIN-SUFFIX,datagtm.apostou.bet.br,REJECT
+DOMAIN-SUFFIX,datahighway-web.fancode.com,REJECT
 DOMAIN-SUFFIX,datahossistore.hossishop.com,REJECT
 DOMAIN-SUFFIX,datahub.linkate.me,REJECT
 DOMAIN-SUFFIX,datahub.livingbooktimelines.com,REJECT
@@ -178191,6 +178199,7 @@ DOMAIN-SUFFIX,modallyparure.com,REJECT
 DOMAIN-SUFFIX,modastro.ee,REJECT
 DOMAIN-SUFFIX,moddb.fr,REJECT
 DOMAIN-SUFFIX,modecleaning.com,REJECT
+DOMAIN-SUFFIX,model-api.learnings.ai,REJECT
 DOMAIN-SUFFIX,modelatos.com,REJECT
 DOMAIN-SUFFIX,modelingdoableinsure.com,REJECT
 DOMAIN-SUFFIX,modeljav09212026.shop,REJECT
@@ -238498,6 +238507,7 @@ DOMAIN-SUFFIX,ssp.meba.kr,REJECT
 DOMAIN-SUFFIX,ssp.mediation.trnox.com,REJECT
 DOMAIN-SUFFIX,ssp.moeli.net,REJECT
 DOMAIN-SUFFIX,ssp.ngf132.com,REJECT
+DOMAIN-SUFFIX,ssp.qq.com,REJECT
 DOMAIN-SUFFIX,ssp.rutube.ru,REJECT
 DOMAIN-SUFFIX,ssp.semuadisini.xyz,REJECT
 DOMAIN-SUFFIX,ssp.seznam.cz,REJECT
@@ -280345,6 +280355,7 @@ DOMAIN-SUFFIX,vmat.fanpass.es,REJECT
 DOMAIN-SUFFIX,vmat.fanpass.fr,REJECT
 DOMAIN-SUFFIX,vmat.fanpass.net,REJECT
 DOMAIN-SUFFIX,vmats.topnutritioncoaching.com,REJECT
+DOMAIN-SUFFIX,vmax-ads.fancode.com,REJECT
 DOMAIN-SUFFIX,vmayman.com,REJECT
 DOMAIN-SUFFIX,vmcokqcekeexy.website,REJECT
 DOMAIN-SUFFIX,vmcrkgnrffkgp.space,REJECT
