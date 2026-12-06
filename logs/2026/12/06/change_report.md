@@ -1,6 +1,6 @@
 # 变更报告 2026-12-06
 
-生成时间：2026-12-06 06:40:58
+生成时间：2026-12-06 20:53:35
 
 ---
 
@@ -15,16 +15,16 @@
 ## 代理模块
 
 - 原有规则数：48839
-- 新增规则数：0
+- 新增规则数：6
 - 去重删除：3073
-- 最终规则数：48839
+- 最终规则数：48845
 
 ## 去广告模块
 
 - 原有规则数：250240
-- 新增规则数：0
-- 去重删除：1581
-- 最终规则数：250240
+- 新增规则数：370
+- 去重删除：1585
+- 最终规则数：250609
 
 ## 规则冲突检测
 
@@ -80,27 +80,27 @@
 
 - ('DOMAIN-SUFFIX,OMAIN-SUFFIX,BING.NET,PROXY', "策略 'BING.NET' 不合法")
 - ('DOMAIN-SUFFIX,IP-CIDR,64.23.132.171/32,no-resolve,PROXY', "策略 '64.23.132.171/32' 不合法")
-- ('DOMAIN-SUFFIX,IP-CIDR,159.89.204.203/32,no-resolve,PROXY', "策略 '159.89.204.203/32' 不合法")
 - ('DOMAIN-SUFFIX,IP-CIDR,143.198.200.27/32,no-resolve,PROXY', "策略 '143.198.200.27/32' 不合法")
-- ('DOMAIN-SUFFIX,IP-CIDR,45.76.214.191/32,no-resolve,PROXY', "策略 '45.76.214.191/32' 不合法")
 - ('DOMAIN-SUFFIX,IP-CIDR,24.199.123.28/32,no-resolve,PROXY', "策略 '24.199.123.28/32' 不合法")
+- ('DOMAIN-SUFFIX,IP-CIDR,45.76.214.191/32,no-resolve,PROXY', "策略 '45.76.214.191/32' 不合法")
+- ('DOMAIN-SUFFIX,IP-CIDR,159.89.204.203/32,no-resolve,PROXY', "策略 '159.89.204.203/32' 不合法")
 ## 规则源健康状态
 
-- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module (成功 203, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module (成功 203, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule (成功 203, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/refs/heads/main/sr_app_ad.module (成功 203, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/refs/heads/main/modules/startingad.module (成功 203, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module (成功 203, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/refs/heads/main/modules/%E6%B5%8B%E8%AF%95.module (成功 203, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneAntiAds.list (成功 203, 失败 0, 连续失败 0)
-- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_top500_banlist_ad.conf (成功 42, 失败 0, 连续失败 0)
-- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf (成功 42, 失败 0, 连续失败 0)
-- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf (成功 42, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module (成功 204, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module (成功 204, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule (成功 204, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/refs/heads/main/sr_app_ad.module (成功 204, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/refs/heads/main/modules/startingad.module (成功 204, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module (成功 204, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/refs/heads/main/modules/%E6%B5%8B%E8%AF%95.module (成功 204, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneAntiAds.list (成功 204, 失败 0, 连续失败 0)
+- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_top500_banlist_ad.conf (成功 43, 失败 0, 连续失败 0)
+- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf (成功 43, 失败 0, 连续失败 0)
+- ✅ https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf (成功 43, 失败 0, 连续失败 0)
 - ✅ https://yfamilys.com/module/AdBlock.module (成功 32, 失败 0, 连续失败 0)
 - ✅ https://yfamilys.com/module/adultraplus.module (成功 32, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/AdBlock.module (成功 10, 失败 0, 连续失败 0)
-- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/adultraplus.module (成功 10, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/AdBlock.module (成功 11, 失败 0, 连续失败 0)
+- ✅ https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/adultraplus.module (成功 11, 失败 0, 连续失败 0)
 ## DNS 泄漏风险
 
 - **高风险 - 直连海外域名**
