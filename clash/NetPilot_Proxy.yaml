@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48686
+# 条目数：48692
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -8213,6 +8213,9 @@ payload:
   - 'DOMAIN-SUFFIX,bybit.biz'
   - 'DOMAIN-SUFFIX,bybit.cloud'
   - 'DOMAIN-SUFFIX,bybit.com'
+  - 'DOMAIN-SUFFIX,bybit.eu'
+  - 'DOMAIN-SUFFIX,bybit.kz'
+  - 'DOMAIN-SUFFIX,bybit.org'
   - 'DOMAIN-SUFFIX,bybitglobal.com'
   - 'DOMAIN-SUFFIX,bycbe.com'
   - 'DOMAIN-SUFFIX,bycsi.com'
@@ -14804,9 +14807,11 @@ payload:
   - 'DOMAIN-SUFFIX,ff63.net'
   - 'DOMAIN-SUFFIX,ff656.net'
   - 'DOMAIN-SUFFIX,ffacebook.com'
+  - 'DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com'
   - 'DOMAIN-SUFFIX,ffcafe.org'
   - 'DOMAIN-SUFFIX,ffddff.com'
   - 'DOMAIN-SUFFIX,ffdy.cc'
+  - 'DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de'
   - 'DOMAIN-SUFFIX,fffdm.com'
   - 'DOMAIN-SUFFIX,fffff.at'
   - 'DOMAIN-SUFFIX,fffucked.com'
@@ -42063,6 +42068,7 @@ payload:
   - 'DOMAIN-SUFFIX,wsjshop.com'
   - 'DOMAIN-SUFFIX,wsjwine.com'
   - 'DOMAIN-SUFFIX,wskg.org'
+  - 'DOMAIN-SUFFIX,wsot2022.com'
   - 'DOMAIN-SUFFIX,wspaper.org'
   - 'DOMAIN-SUFFIX,wsvn.com'
   - 'DOMAIN-SUFFIX,wtamu.edu'
