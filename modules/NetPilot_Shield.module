@@ -1,14 +1,14 @@
 #!name=NetPilot Shield
 
-#!desc=代理规则: 48845 ｜ 去广告规则: 253183
+#!desc=代理规则: 48845 ｜ 去广告规则: 253200
 
 # 描述：代理分流 + 去广告模块，自动更新
 
-# 更新时间: 2026-12-09 09:46:15 北京时间
+# 更新时间: 2026-12-10 01:36:52 北京时间
 
 # 代理规则总数: 48845
 
-# 去广告规则总数: 253183
+# 去广告规则总数: 253200
 
 [Rule]
 
@@ -69307,6 +69307,7 @@ DOMAIN-SUFFIX,api.tortamanoodontologia.com.br,REJECT
 DOMAIN-SUFFIX,api.touch-moblie.com,REJECT
 DOMAIN-SUFFIX,api.toyboxdiversoes.com.br,REJECT
 DOMAIN-SUFFIX,api.trabalhedeondequiser.com.br,REJECT
+DOMAIN-SUFFIX,api.trackship.shipengine.com,REJECT
 DOMAIN-SUFFIX,api.trafegocomhamilton.com.br,REJECT
 DOMAIN-SUFFIX,api.trafficfactory.com,REJECT
 DOMAIN-SUFFIX,api.treinoproporcional.website,REJECT
@@ -71018,6 +71019,7 @@ DOMAIN-SUFFIX,artierdustmendobule.cfd,REJECT
 DOMAIN-SUFFIX,artificialboughtme.com,REJECT
 DOMAIN-SUFFIX,artissanat.fr,REJECT
 DOMAIN-SUFFIX,artistchristinacarmel.ericksonbuilt.com,REJECT
+DOMAIN-SUFFIX,artistdid.com,REJECT
 DOMAIN-SUFFIX,artisticcoast.info,REJECT
 DOMAIN-SUFFIX,artisticcoast.pro,REJECT
 DOMAIN-SUFFIX,artisticsway.com,REJECT
@@ -74101,6 +74103,7 @@ DOMAIN-SUFFIX,ban.zab.ru,REJECT
 DOMAIN-SUFFIX,banagolivedo.cfd,REJECT
 DOMAIN-SUFFIX,banagosealers.qpon,REJECT
 DOMAIN-SUFFIX,banagosweak.cyou,REJECT
+DOMAIN-SUFFIX,banalennui.com,REJECT
 DOMAIN-SUFFIX,banamertur.com,REJECT
 DOMAIN-SUFFIX,banana.amazingtoys.ch,REJECT
 DOMAIN-SUFFIX,banana.arabtoons.net,REJECT
@@ -74545,6 +74548,7 @@ DOMAIN-SUFFIX,basically97.top,REJECT
 DOMAIN-SUFFIX,basicallyscratchinvestment.com,REJECT
 DOMAIN-SUFFIX,basicallyspacecraft.com,REJECT
 DOMAIN-SUFFIX,basicflow.stape.dev,REJECT
+DOMAIN-SUFFIX,basicmeet.com,REJECT
 DOMAIN-SUFFIX,basicstat.com,REJECT
 DOMAIN-SUFFIX,basilic.io,REJECT
 DOMAIN-SUFFIX,basilisk.community-arts.net,REJECT
@@ -75208,7 +75212,6 @@ DOMAIN-SUFFIX,beacon.itmedia.jp,REJECT
 DOMAIN-SUFFIX,beacon.joinlede.com,REJECT
 DOMAIN-SUFFIX,beacon.klm.com,REJECT
 DOMAIN-SUFFIX,beacon.kmi-us.com,REJECT
-DOMAIN-SUFFIX,beacon.logging.zozo.com,REJECT
 DOMAIN-SUFFIX,beacon.lycos.com,REJECT
 DOMAIN-SUFFIX,beacon.nc-net.or.jp,REJECT
 DOMAIN-SUFFIX,beacon.necotracks.jp,REJECT
@@ -75436,6 +75439,7 @@ DOMAIN-SUFFIX,beenover.com,REJECT
 DOMAIN-SUFFIX,beentoimbredhaikwan.cyou,REJECT
 DOMAIN-SUFFIX,beeparentdo.com,REJECT
 DOMAIN-SUFFIX,beepergaily.com,REJECT
+DOMAIN-SUFFIX,beepmess.com,REJECT
 DOMAIN-SUFFIX,beer2s.millerbrewing.com,REJECT
 DOMAIN-SUFFIX,beeroutetrail.com,REJECT
 DOMAIN-SUFFIX,beesratyou.com,REJECT
@@ -76900,6 +76904,7 @@ DOMAIN-SUFFIX,bikechokedattic.com,REJECT
 DOMAIN-SUFFIX,bikedhoedown.cyou,REJECT
 DOMAIN-SUFFIX,bikeexerciser.com,REJECT
 DOMAIN-SUFFIX,bikemanw.com,REJECT
+DOMAIN-SUFFIX,bikeparade.net,REJECT
 DOMAIN-SUFFIX,bikepaws.com,REJECT
 DOMAIN-SUFFIX,bikesboard.com,REJECT
 DOMAIN-SUFFIX,bikieghyll.qpon,REJECT
@@ -79706,6 +79711,7 @@ DOMAIN-SUFFIX,brunostp.4d-pay.com,REJECT
 DOMAIN-SUFFIX,bruntstabulae.com,REJECT
 DOMAIN-SUFFIX,bruny.net.anwalt.de,REJECT
 DOMAIN-SUFFIX,brusbfjvwpaqx.online,REJECT
+DOMAIN-SUFFIX,brushedpoly.com,REJECT
 DOMAIN-SUFFIX,brushertuftier.shop,REJECT
 DOMAIN-SUFFIX,brushetenglandagacant.qpon,REJECT
 DOMAIN-SUFFIX,brushetlengthychorous.cyou,REJECT
@@ -92876,6 +92882,7 @@ DOMAIN-SUFFIX,customerservice.invacare.eu.com,REJECT
 DOMAIN-SUFFIX,customersucceed.nanophase.com,REJECT
 DOMAIN-SUFFIX,customersvn.net.mydays.de,REJECT
 DOMAIN-SUFFIX,customfingerprints.bablosoft.com,REJECT
+DOMAIN-SUFFIX,customizejackets.com,REJECT
 DOMAIN-SUFFIX,customserver.zerolabs.co,REJECT
 DOMAIN-SUFFIX,customslongest.com,REJECT
 DOMAIN-SUFFIX,customsoftwaredeveloper.com.au,REJECT
@@ -105876,6 +105883,7 @@ DOMAIN-SUFFIX,dm.lianzhixiu.com,REJECT
 DOMAIN-SUFFIX,dm.pushic.com,REJECT
 DOMAIN-SUFFIX,dm.pw0.cn,REJECT
 DOMAIN-SUFFIX,dm.sanwen.net,REJECT
+DOMAIN-SUFFIX,dm.slim01.jp,REJECT
 DOMAIN-SUFFIX,dm.smasfleet.jp,REJECT
 DOMAIN-SUFFIX,dm.smfl.jp,REJECT
 DOMAIN-SUFFIX,dm.smflc.co.jp,REJECT
@@ -120029,6 +120037,7 @@ DOMAIN-SUFFIX,foapsovi.net,REJECT
 DOMAIN-SUFFIX,foatk.eczemahoneyco.com,REJECT
 DOMAIN-SUFFIX,fobsbetalk.cfd,REJECT
 DOMAIN-SUFFIX,focallysufism.com,REJECT
+DOMAIN-SUFFIX,focalvocabulary.com,REJECT
 DOMAIN-SUFFIX,focas.jp,REJECT
 DOMAIN-SUFFIX,focipalaeic.com,REJECT
 DOMAIN-SUFFIX,foco.achadinhos.n1promos.com.br,REJECT
@@ -139271,6 +139280,7 @@ DOMAIN-SUFFIX,hotdesertknights.fr,REJECT
 DOMAIN-SUFFIX,hotel-leparc.fr,REJECT
 DOMAIN-SUFFIX,hotel-marketing.hrs.com,REJECT
 DOMAIN-SUFFIX,hotelboard.org,REJECT
+DOMAIN-SUFFIX,hotelcloset.com,REJECT
 DOMAIN-SUFFIX,hoteldesventesantilles.fr,REJECT
 DOMAIN-SUFFIX,hotelissimo.fr,REJECT
 DOMAIN-SUFFIX,hotelscombined.com.au,REJECT
@@ -141936,6 +141946,7 @@ DOMAIN-SUFFIX,igtuh.nosignalloss.com,REJECT
 DOMAIN-SUFFIX,iguana.cypressridge-pca.org,REJECT
 DOMAIN-SUFFIX,iguana.delbaoliveira.com,REJECT
 DOMAIN-SUFFIX,iguana.indigospot.com,REJECT
+DOMAIN-SUFFIX,iguanaowners.com,REJECT
 DOMAIN-SUFFIX,iguanasoddish.cfd,REJECT
 DOMAIN-SUFFIX,iguaniakeenest.com,REJECT
 DOMAIN-SUFFIX,iguanidcoy.com,REJECT
@@ -149380,6 +149391,7 @@ DOMAIN-SUFFIX,joincpd.com,REJECT
 DOMAIN-SUFFIX,joinedbranded.cyou,REJECT
 DOMAIN-SUFFIX,joinersjubilus.shop,REJECT
 DOMAIN-SUFFIX,joinersrigwagon.cyou,REJECT
+DOMAIN-SUFFIX,joingroovy.com,REJECT
 DOMAIN-SUFFIX,joinmassive.com,REJECT
 DOMAIN-SUFFIX,joinmy.site,REJECT
 DOMAIN-SUFFIX,joinpropeller.com,REJECT
@@ -155176,6 +155188,7 @@ DOMAIN-SUFFIX,landmilbonzery.com,REJECT
 DOMAIN-SUFFIX,landscaperedressave.com,REJECT
 DOMAIN-SUFFIX,landscapestoleabbey.com,REJECT
 DOMAIN-SUFFIX,landsideresendtrousers.com,REJECT
+DOMAIN-SUFFIX,landsizes.com,REJECT
 DOMAIN-SUFFIX,landslideprisonsimile.com,REJECT
 DOMAIN-SUFFIX,landsnail.bindle.io,REJECT
 DOMAIN-SUFFIX,landsnail.brownfield.dev,REJECT
@@ -166103,6 +166116,7 @@ DOMAIN-SUFFIX,logging.je-apps.com,REJECT
 DOMAIN-SUFFIX,logging.kinhtedothi.vn,REJECT
 DOMAIN-SUFFIX,logging.prefixbox.com,REJECT
 DOMAIN-SUFFIX,logging.pw.adn.cloud,REJECT
+DOMAIN-SUFFIX,logging.zozo.com,REJECT
 DOMAIN-SUFFIX,loggingapi.spingo.com,REJECT
 DOMAIN-SUFFIX,loggingservices.tribune.com,REJECT
 DOMAIN-SUFFIX,loggly.cheatsheet.com,REJECT
@@ -190663,6 +190677,7 @@ DOMAIN-SUFFIX,opacitycouleur.cyou,REJECT
 DOMAIN-SUFFIX,opacitypekans.qpon,REJECT
 DOMAIN-SUFFIX,opacousxanthan.qpon,REJECT
 DOMAIN-SUFFIX,opads.us,REJECT
+DOMAIN-SUFFIX,opalcut.com,REJECT
 DOMAIN-SUFFIX,opaledmistful.cyou,REJECT
 DOMAIN-SUFFIX,opalizedogbolt.cyou,REJECT
 DOMAIN-SUFFIX,opalizejupes.cfd,REJECT
@@ -253837,6 +253852,7 @@ DOMAIN-SUFFIX,stats.eknmedia.com,REJECT
 DOMAIN-SUFFIX,stats.ekomenyong.com,REJECT
 DOMAIN-SUFFIX,stats.elcrucerista.es,REJECT
 DOMAIN-SUFFIX,stats.elementary.io,REJECT
+DOMAIN-SUFFIX,stats.eliasruiz.com,REJECT
 DOMAIN-SUFFIX,stats.eliteclng.com,REJECT
 DOMAIN-SUFFIX,stats.eliveshop.de,REJECT
 DOMAIN-SUFFIX,stats.elixir-lang.org,REJECT
@@ -276290,6 +276306,7 @@ DOMAIN-SUFFIX,uhngoc.revolveclothing.es,REJECT
 DOMAIN-SUFFIX,uhnrcmlqloxij.site,REJECT
 DOMAIN-SUFFIX,uhnvoddrtwyeg.website,REJECT
 DOMAIN-SUFFIX,uhodsplo.com,REJECT
+DOMAIN-SUFFIX,uhoh.etke.cc,REJECT
 DOMAIN-SUFFIX,uhoooiashgcvg.space,REJECT
 DOMAIN-SUFFIX,uhopdhvsatlvf.store,REJECT
 DOMAIN-SUFFIX,uhoyczjndgwrn.site,REJECT
