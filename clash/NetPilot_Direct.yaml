@@ -1,5 +1,5 @@
 # NetPilot 直连规则集（DIRECT）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：111067
+# 条目数：111065
 payload:
   - 'DOMAIN,2mdn-cn.net'
   - 'DOMAIN,2mdn.net'
@@ -75627,8 +75627,6 @@ payload:
   - 'DOMAIN-SUFFIX,qweather.net'
   - 'DOMAIN-SUFFIX,qweatherapi.com'
   - 'DOMAIN-SUFFIX,qwebapp.com'
-  - 'DOMAIN-SUFFIX,qwen.ai'
-  - 'DOMAIN-SUFFIX,qwenlm.ai'
   - 'DOMAIN-SUFFIX,qwerdns.com'
   - 'DOMAIN-SUFFIX,qwerhost.com'
   - 'DOMAIN-SUFFIX,qwfync.com'

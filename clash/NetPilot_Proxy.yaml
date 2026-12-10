@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48692
+# 条目数：48699
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -97,12 +97,17 @@ payload:
   - 'DOMAIN,rsshub.woodland.cafe'
   - 'DOMAIN,rsshub2.asailor.org'
   - 'DOMAIN,self.events.data.microsoft.com'
+  - 'DOMAIN,stdtime.gov.hk'
   - 'DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com'
   - 'DOMAIN,supercell.helpshift.com'
   - 'DOMAIN,swallow.apple.com'
   - 'DOMAIN,time.apple.com'
   - 'DOMAIN,time.asia.apple.com'
+  - 'DOMAIN,time.chu.nrc.ca'
   - 'DOMAIN,time.euro.apple.com'
+  - 'DOMAIN,time.hko.hk'
+  - 'DOMAIN,time.smg.gov.mo'
+  - 'DOMAIN,time.ufe.cz'
   - 'DOMAIN,ubisoft.siteintercept.qualtrics.com'
   - 'DOMAIN,ut1-time.colorado.edu'
   - 'DOMAIN,utcnist.colorado.edu'
@@ -32346,6 +32351,8 @@ payload:
   - 'DOMAIN-SUFFIX,qwant.de'
   - 'DOMAIN-SUFFIX,qwant.fr'
   - 'DOMAIN-SUFFIX,qwant.it'
+  - 'DOMAIN-SUFFIX,qwen.ai'
+  - 'DOMAIN-SUFFIX,qwenlm.ai'
   - 'DOMAIN-SUFFIX,qwertasdfg.myftp.biz'
   - 'DOMAIN-SUFFIX,qwertyuiopzxcvbnm.icu'
   - 'DOMAIN-SUFFIX,qwq.moe'

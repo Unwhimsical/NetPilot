@@ -1,5 +1,5 @@
 #!name=NetPilot Direct
-#!desc=直连规则总数: 111070
+#!desc=直连规则总数: 111068
 # 由 NetPilot 转换器自 Shadowrocket 模块自动生成（Surge 合规版），源更新后自动同步，请勿手动编辑。
 
 [Rule]
@@ -75630,8 +75630,6 @@ DOMAIN-SUFFIX,qweather.com,DIRECT
 DOMAIN-SUFFIX,qweather.net,DIRECT
 DOMAIN-SUFFIX,qweatherapi.com,DIRECT
 DOMAIN-SUFFIX,qwebapp.com,DIRECT
-DOMAIN-SUFFIX,qwen.ai,DIRECT
-DOMAIN-SUFFIX,qwenlm.ai,DIRECT
 DOMAIN-SUFFIX,qwerdns.com,DIRECT
 DOMAIN-SUFFIX,qwerhost.com,DIRECT
 DOMAIN-SUFFIX,qwfync.com,DIRECT

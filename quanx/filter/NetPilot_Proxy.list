@@ -1,5 +1,5 @@
 # NetPilot 代理过滤器（proxy）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48692
+# 条目数：48699
 host, 1password.drift.click, proxy
 host, a4e8s8k3.map2.ssl.hwcdn.net, proxy
 host, adobeereg.com, proxy
@@ -96,12 +96,17 @@ host, rsshub.umzzz.com, proxy
 host, rsshub.woodland.cafe, proxy
 host, rsshub2.asailor.org, proxy
 host, self.events.data.microsoft.com, proxy
+host, stdtime.gov.hk, proxy
 host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, proxy
 host, supercell.helpshift.com, proxy
 host, swallow.apple.com, proxy
 host, time.apple.com, proxy
 host, time.asia.apple.com, proxy
+host, time.chu.nrc.ca, proxy
 host, time.euro.apple.com, proxy
+host, time.hko.hk, proxy
+host, time.smg.gov.mo, proxy
+host, time.ufe.cz, proxy
 host, ubisoft.siteintercept.qualtrics.com, proxy
 host, ut1-time.colorado.edu, proxy
 host, utcnist.colorado.edu, proxy
@@ -32345,6 +32350,8 @@ host-suffix, qwant.com, proxy
 host-suffix, qwant.de, proxy
 host-suffix, qwant.fr, proxy
 host-suffix, qwant.it, proxy
+host-suffix, qwen.ai, proxy
+host-suffix, qwenlm.ai, proxy
 host-suffix, qwertasdfg.myftp.biz, proxy
 host-suffix, qwertyuiopzxcvbnm.icu, proxy
 host-suffix, qwq.moe, proxy

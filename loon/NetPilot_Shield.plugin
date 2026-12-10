@@ -1,5 +1,5 @@
 #!name=NetPilot Shield (Loon)
-#!desc=代理规则: 48845 ｜ 去广告规则: 253575
+#!desc=代理规则: 48852 ｜ 去广告规则: 253585
 # 由 NetPilot 转换器自 Shadowrocket 模块自动生成，源更新后自动同步，请勿手动编辑。
 
 [Rule]
@@ -99,12 +99,17 @@ DOMAIN,rsshub.umzzz.com,PROXY
 DOMAIN,rsshub.woodland.cafe,PROXY
 DOMAIN,rsshub2.asailor.org,PROXY
 DOMAIN,self.events.data.microsoft.com,PROXY
+DOMAIN,stdtime.gov.hk,PROXY
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,PROXY
 DOMAIN,supercell.helpshift.com,PROXY
 DOMAIN,swallow.apple.com,PROXY
 DOMAIN,time.apple.com,PROXY
 DOMAIN,time.asia.apple.com,PROXY
+DOMAIN,time.chu.nrc.ca,PROXY
 DOMAIN,time.euro.apple.com,PROXY
+DOMAIN,time.hko.hk,PROXY
+DOMAIN,time.smg.gov.mo,PROXY
+DOMAIN,time.ufe.cz,PROXY
 DOMAIN,ubisoft.siteintercept.qualtrics.com,PROXY
 DOMAIN,ut1-time.colorado.edu,PROXY
 DOMAIN,utcnist.colorado.edu,PROXY
@@ -32326,6 +32331,8 @@ DOMAIN-SUFFIX,qwant.com,PROXY
 DOMAIN-SUFFIX,qwant.de,PROXY
 DOMAIN-SUFFIX,qwant.fr,PROXY
 DOMAIN-SUFFIX,qwant.it,PROXY
+DOMAIN-SUFFIX,qwen.ai,PROXY
+DOMAIN-SUFFIX,qwenlm.ai,PROXY
 DOMAIN-SUFFIX,qwertasdfg.myftp.biz,PROXY
 DOMAIN-SUFFIX,qwertyuiopzxcvbnm.icu,PROXY
 DOMAIN-SUFFIX,qwq.moe,PROXY
@@ -86386,6 +86393,7 @@ DOMAIN-SUFFIX,classicjack.com,REJECT
 DOMAIN-SUFFIX,classicnotebook.com,REJECT
 DOMAIN-SUFFIX,classicraven.com,REJECT
 DOMAIN-SUFFIX,classicsubdivide.com,REJECT
+DOMAIN-SUFFIX,classify-app-in.allawnos.com,REJECT
 DOMAIN-SUFFIX,classroomlf.com,REJECT
 DOMAIN-SUFFIX,clasttintingmoronry.cfd,REJECT
 DOMAIN-SUFFIX,clattydevelin.cfd,REJECT
@@ -86730,6 +86738,7 @@ DOMAIN-SUFFIX,click.justwatch.com,REJECT
 DOMAIN-SUFFIX,click.jve.net,REJECT
 DOMAIN-SUFFIX,click.ketoplan24.com,REJECT
 DOMAIN-SUFFIX,click.lenovo.com,REJECT
+DOMAIN-SUFFIX,click.linkadx.com,REJECT
 DOMAIN-SUFFIX,click.livejasmin.com,REJECT
 DOMAIN-SUFFIX,click.localnews.click,REJECT
 DOMAIN-SUFFIX,click.mail.hotels.com,REJECT
@@ -87466,6 +87475,7 @@ DOMAIN-SUFFIX,cluep.com,REJECT
 DOMAIN-SUFFIX,clugblieteuus.site,REJECT
 DOMAIN-SUFFIX,cluinglwo.qpon,REJECT
 DOMAIN-SUFFIX,clumperrucksey.life,REJECT
+DOMAIN-SUFFIX,clumsy.xhamster.com,REJECT
 DOMAIN-SUFFIX,clumsybuttonbristle.com,REJECT
 DOMAIN-SUFFIX,clumsycar.com,REJECT
 DOMAIN-SUFFIX,clunen.com,REJECT
@@ -119129,6 +119139,7 @@ DOMAIN-SUFFIX,fishhoo.com,REJECT
 DOMAIN-SUFFIX,fishilytrisomy.shop,REJECT
 DOMAIN-SUFFIX,fishing.bucketbro.com.au,REJECT
 DOMAIN-SUFFIX,fishinghandcuff.com,REJECT
+DOMAIN-SUFFIX,fishingheart.com,REJECT
 DOMAIN-SUFFIX,fishingrodsgalore.com,REJECT
 DOMAIN-SUFFIX,fishingslaplobby.com,REJECT
 DOMAIN-SUFFIX,fishingtoolsbox.com,REJECT
@@ -139484,6 +139495,7 @@ DOMAIN-SUFFIX,hourglassinedible.com,REJECT
 DOMAIN-SUFFIX,hourspaltrypointed.com,REJECT
 DOMAIN-SUFFIX,houseads-prod.elasticbeanstalk.com,REJECT
 DOMAIN-SUFFIX,houseads.ttpsdk.info,REJECT
+DOMAIN-SUFFIX,houseahoy.com,REJECT
 DOMAIN-SUFFIX,housebutsoon.com,REJECT
 DOMAIN-SUFFIX,housecarefullyidiotic.com,REJECT
 DOMAIN-SUFFIX,housedbromids.qpon,REJECT
@@ -145749,6 +145761,7 @@ DOMAIN-SUFFIX,inteindamotion.click,REJECT
 DOMAIN-SUFFIX,intel-trk.informa.com,REJECT
 DOMAIN-SUFFIX,intel-trk.lloydslistintelligence.com,REJECT
 DOMAIN-SUFFIX,intel-trk.primalpictures.com,REJECT
+DOMAIN-SUFFIX,intel.thehub.ca,REJECT
 DOMAIN-SUFFIX,intel.web.noleggiare.it,REJECT
 DOMAIN-SUFFIX,intela.com,REJECT
 DOMAIN-SUFFIX,intelcom-on.progressionlive.com,REJECT
@@ -156680,6 +156693,7 @@ DOMAIN-SUFFIX,letsfinder.com,REJECT
 DOMAIN-SUFFIX,letsgo.amuseyourday.com,REJECT
 DOMAIN-SUFFIX,letsgo.bobiotics.nl,REJECT
 DOMAIN-SUFFIX,letsgo.purebob.com,REJECT
+DOMAIN-SUFFIX,letsruminate.com,REJECT
 DOMAIN-SUFFIX,letssearch.com,REJECT
 DOMAIN-SUFFIX,letterdigamyaxillar.cyou,REJECT
 DOMAIN-SUFFIX,lettermechanism.com,REJECT
@@ -169596,6 +169610,7 @@ DOMAIN-SUFFIX,mappyt.fr,REJECT
 DOMAIN-SUFFIX,maps-icloud.today,REJECT
 DOMAIN-SUFFIX,mapscu.fmservice.com,REJECT
 DOMAIN-SUFFIX,mapsdiker.cfd,REJECT
+DOMAIN-SUFFIX,maptensor.com,REJECT
 DOMAIN-SUFFIX,mapupdatezone.com,REJECT
 DOMAIN-SUFFIX,mapvaa.reloj.es,REJECT
 DOMAIN-SUFFIX,mapvl.getinvestors.net,REJECT
@@ -188480,6 +188495,7 @@ DOMAIN-SUFFIX,obtundsfundus.qpon,REJECT
 DOMAIN-SUFFIX,obtuserunaxledkassite.cyou,REJECT
 DOMAIN-SUFFIX,obuntoibafqlz.site,REJECT
 DOMAIN-SUFFIX,obuqwygptmjge.website,REJECT
+DOMAIN-SUFFIX,obus-conf-in.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,obus-in.dc.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,obuse-apple.com,REJECT
 DOMAIN-SUFFIX,obutl.4patriots.com,REJECT
@@ -218686,6 +218702,7 @@ DOMAIN-SUFFIX,server.furnberry.com,REJECT
 DOMAIN-SUFFIX,server.furniturecity.sg,REJECT
 DOMAIN-SUFFIX,server.furnituredepot.sg,REJECT
 DOMAIN-SUFFIX,server.furniturelaagbe.com,REJECT
+DOMAIN-SUFFIX,server.fuse.analytics-engine.com,REJECT
 DOMAIN-SUFFIX,server.fusionarena.ch,REJECT
 DOMAIN-SUFFIX,server.fusiondripbd.com,REJECT
 DOMAIN-SUFFIX,server.fusionlivinginterior.com,REJECT
