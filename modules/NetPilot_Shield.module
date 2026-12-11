@@ -1,14 +1,14 @@
 #!name=NetPilot Shield
 
-#!desc=代理规则: 48852 ｜ 去广告规则: 253951
+#!desc=代理规则: 48852 ｜ 去广告规则: 253959
 
 # 描述：代理分流 + 去广告模块，自动更新
 
-# 更新时间: 2026-12-11 15:59:24 北京时间
+# 更新时间: 2026-12-12 04:26:33 北京时间
 
 # 代理规则总数: 48852
 
-# 去广告规则总数: 253951
+# 去广告规则总数: 253959
 
 [Rule]
 
@@ -58985,6 +58985,7 @@ DOMAIN-SUFFIX,adgebra.co.in,REJECT
 DOMAIN-SUFFIX,adgebra.in,REJECT
 DOMAIN-SUFFIX,adgebra.net,REJECT
 DOMAIN-SUFFIX,adgeek.net,REJECT
+DOMAIN-SUFFIX,adgentek.ai,REJECT
 DOMAIN-SUFFIX,adgeo.163.com,REJECT
 DOMAIN-SUFFIX,adghndou0sdh.ru,REJECT
 DOMAIN-SUFFIX,adgirl.yes24.com,REJECT
@@ -78668,6 +78669,7 @@ DOMAIN-SUFFIX,bookadil.com,REJECT
 DOMAIN-SUFFIX,bookan.mithilakhandaker.com,REJECT
 DOMAIN-SUFFIX,bookbannershop.com,REJECT
 DOMAIN-SUFFIX,bookbeef.com,REJECT
+DOMAIN-SUFFIX,bookbless.com,REJECT
 DOMAIN-SUFFIX,bookersclar.com,REJECT
 DOMAIN-SUFFIX,bookersorted.cfd,REJECT
 DOMAIN-SUFFIX,bookerywhishmishear.cfd,REJECT
@@ -93045,6 +93047,7 @@ DOMAIN-SUFFIX,cutlasaglypha.qpon,REJECT
 DOMAIN-SUFFIX,cutlasepulary.rest,REJECT
 DOMAIN-SUFFIX,cutld.kahootsfeedandpet.com,REJECT
 DOMAIN-SUFFIX,cutletyet.com,REJECT
+DOMAIN-SUFFIX,cutopals.com,REJECT
 DOMAIN-SUFFIX,cutqsq.winningappliances.com.au,REJECT
 DOMAIN-SUFFIX,cutsmarter.net,REJECT
 DOMAIN-SUFFIX,cuttaildeponer.cfd,REJECT
@@ -156400,6 +156403,7 @@ DOMAIN-SUFFIX,leadingedgecash.com,REJECT
 DOMAIN-SUFFIX,leadintelligence.co.uk,REJECT
 DOMAIN-SUFFIX,leadium.com,REJECT
 DOMAIN-SUFFIX,leadlab.click,REJECT
+DOMAIN-SUFFIX,leadlatte.com,REJECT
 DOMAIN-SUFFIX,leadlife.com,REJECT
 DOMAIN-SUFFIX,leadmanagement.leads360.com,REJECT
 DOMAIN-SUFFIX,leadmanagement.velocify.com,REJECT
@@ -156761,6 +156765,7 @@ DOMAIN-SUFFIX,lentoscrocuta.shop,REJECT
 DOMAIN-SUFFIX,lentspeaking.com,REJECT
 DOMAIN-SUFFIX,lenty.ru,REJECT
 DOMAIN-SUFFIX,lenvoycotised.cfd,REJECT
+DOMAIN-SUFFIX,leo-common.hepsiburada.com,REJECT
 DOMAIN-SUFFIX,leo.goplay.be,REJECT
 DOMAIN-SUFFIX,leo.hepsiburada.com,REJECT
 DOMAIN-SUFFIX,leo.play.tv,REJECT
@@ -157650,6 +157655,7 @@ DOMAIN-SUFFIX,limonads.net,REJECT
 DOMAIN-SUFFIX,limone.iltrovatore.it,REJECT
 DOMAIN-SUFFIX,limonecomunicacao.com.br,REJECT
 DOMAIN-SUFFIX,limosichazans.cyou,REJECT
+DOMAIN-SUFFIX,limotrolley.com,REJECT
 DOMAIN-SUFFIX,limp-signal.pro,REJECT
 DOMAIN-SUFFIX,limpet.pioneerlandscapingllc.com,REJECT
 DOMAIN-SUFFIX,limpet.yago.dev,REJECT
@@ -186705,6 +186711,7 @@ DOMAIN-SUFFIX,notix.io,REJECT
 DOMAIN-SUFFIX,notkzagdxohep.online,REJECT
 DOMAIN-SUFFIX,notlwkjg8.com,REJECT
 DOMAIN-SUFFIX,notmil.com,REJECT
+DOMAIN-SUFFIX,notoneline.com,REJECT
 DOMAIN-SUFFIX,notonthebedsheets.com,REJECT
 DOMAIN-SUFFIX,notorietycheerypositively.com,REJECT
 DOMAIN-SUFFIX,notorietysoldduplicate.com,REJECT
@@ -192350,6 +192357,7 @@ DOMAIN-SUFFIX,ourselvesincompetentlearned.com,REJECT
 DOMAIN-SUFFIX,ourskrbjjnpar.site,REJECT
 DOMAIN-SUFFIX,oursrestrict.com,REJECT
 DOMAIN-SUFFIX,ourstats.de,REJECT
+DOMAIN-SUFFIX,oursustainable.com,REJECT
 DOMAIN-SUFFIX,ourtecads.com,REJECT
 DOMAIN-SUFFIX,ourtoolbar.com,REJECT
 DOMAIN-SUFFIX,ourtown.toledoparent.com,REJECT
@@ -308373,6 +308381,25 @@ redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/
 redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/feed\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_5.js, requires-body=true, max-size=-1, timeout=60
 redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/homefeed\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_5.js, requires-body=true, max-size=-1, timeout=60
 redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/homefeed\/categories, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_5.js, requires-body=true, max-size=-1, timeout=60
+bdpan.ads = type=http-response, pattern=^https?:\/\/afd\.baidu\.com\/afd\/entry, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/bdpan.ads_7.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/system_service\/splash_config, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/system_service\/config\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/search\/trending, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/search\/notes\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/search\/hot_list, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/search\/hint, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/widgets, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/videofeed\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/video\/save, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/tabfeed, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/redtube\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/live_photo\/save, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/imagefeed, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/note\/feed\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/homefeed\?, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+redbook.ads = type=http-response, pattern=^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/homefeed\/categories, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/redbook.ads_6.js, requires-body=true, max-size=-1, timeout=60
+bdpan.ads = type=http-response, pattern=^https:\/\/pan\.baidu\.com\/rest\/.*\/membership\/user\?(?:[^#?&]+&)*method=gamecenter, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/bdpan.ads_7.js, requires-body=true, max-size=-1, timeout=60
+bdpan.ads = type=http-response, pattern=^https:\/\/pan\.baidu\.com\/feed\/cardinfos, script-path=https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/local_js/bdpan.ads_7.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 
