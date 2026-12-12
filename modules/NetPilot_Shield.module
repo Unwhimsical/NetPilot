@@ -1,14 +1,14 @@
 #!name=NetPilot Shield
 
-#!desc=代理规则: 48853 ｜ 去广告规则: 254340
+#!desc=代理规则: 48853 ｜ 去广告规则: 254356
 
 # 描述：代理分流 + 去广告模块，自动更新
 
-# 更新时间: 2026-12-12 16:07:44 北京时间
+# 更新时间: 2026-12-13 03:16:07 北京时间
 
 # 代理规则总数: 48853
 
-# 去广告规则总数: 254340
+# 去广告规则总数: 254356
 
 [Rule]
 
@@ -65688,6 +65688,7 @@ DOMAIN-SUFFIX,analytics.ci-360.se,REJECT
 DOMAIN-SUFFIX,analytics.cibc.com,REJECT
 DOMAIN-SUFFIX,analytics.cibcrewards.com,REJECT
 DOMAIN-SUFFIX,analytics.cincopa.com,REJECT
+DOMAIN-SUFFIX,analytics.cinecat.eu,REJECT
 DOMAIN-SUFFIX,analytics.cinematoday.jp,REJECT
 DOMAIN-SUFFIX,analytics.cirroenergy.com,REJECT
 DOMAIN-SUFFIX,analytics.ciseway.se,REJECT
@@ -70024,6 +70025,7 @@ DOMAIN-SUFFIX,app.metrotix.com,REJECT
 DOMAIN-SUFFIX,app.mgoblue.com,REJECT
 DOMAIN-SUFFIX,app.miamiredhawks.com,REJECT
 DOMAIN-SUFFIX,app.miniminideals.com,REJECT
+DOMAIN-SUFFIX,app.mirozen.com,REJECT
 DOMAIN-SUFFIX,app.missouristatebears.com,REJECT
 DOMAIN-SUFFIX,app.mjec.ca,REJECT
 DOMAIN-SUFFIX,app.mk.westernunion.com,REJECT
@@ -76041,6 +76043,7 @@ DOMAIN-SUFFIX,bestridrabbleunhope.cfd,REJECT
 DOMAIN-SUFFIX,bestshockers.com,REJECT
 DOMAIN-SUFFIX,bestshoesboot.com,REJECT
 DOMAIN-SUFFIX,bestsizeservice.top,REJECT
+DOMAIN-SUFFIX,bestspoil.com,REJECT
 DOMAIN-SUFFIX,bestsportsbra.com,REJECT
 DOMAIN-SUFFIX,bestssrv.com,REJECT
 DOMAIN-SUFFIX,beststores4u.com,REJECT
@@ -107247,6 +107250,7 @@ DOMAIN-SUFFIX,drake4.xyz,REJECT
 DOMAIN-SUFFIX,drakeesh.com,REJECT
 DOMAIN-SUFFIX,drakerecitalpraised.com,REJECT
 DOMAIN-SUFFIX,drakpaihsdnbr.space,REJECT
+DOMAIN-SUFFIX,dramajib.com,REJECT
 DOMAIN-SUFFIX,dramatic-challenge.com,REJECT
 DOMAIN-SUFFIX,dramaticdirection.com,REJECT
 DOMAIN-SUFFIX,dramaticsalad.com,REJECT
@@ -115208,6 +115212,7 @@ DOMAIN-SUFFIX,events.devcycle.com,REJECT
 DOMAIN-SUFFIX,events.donerstopbeeston.co.uk,REJECT
 DOMAIN-SUFFIX,events.dot-st.com,REJECT
 DOMAIN-SUFFIX,events.drogariaveracruz.com.br,REJECT
+DOMAIN-SUFFIX,events.easyterra.com,REJECT
 DOMAIN-SUFFIX,events.edaville.com,REJECT
 DOMAIN-SUFFIX,events.elev.io,REJECT
 DOMAIN-SUFFIX,events.elliemae.com,REJECT
@@ -155926,6 +155931,7 @@ DOMAIN-SUFFIX,latentblackenedcolonialism.com,REJECT
 DOMAIN-SUFFIX,lateranmatanza.com,REJECT
 DOMAIN-SUFFIX,latest-songs.com,REJECT
 DOMAIN-SUFFIX,latestfriarly.shop,REJECT
+DOMAIN-SUFFIX,latgw.fun,REJECT
 DOMAIN-SUFFIX,lathenredded.cfd,REJECT
 DOMAIN-SUFFIX,latherachelesscatastrophe.com,REJECT
 DOMAIN-SUFFIX,latherprofanecognizance.com,REJECT
@@ -158883,6 +158889,7 @@ DOMAIN-SUFFIX,lnkqc.ellos.us,REJECT
 DOMAIN-SUFFIX,lnkrdr.com,REJECT
 DOMAIN-SUFFIX,lnks.gd,REJECT
 DOMAIN-SUFFIX,lnkuotrldxswm.website,REJECT
+DOMAIN-SUFFIX,lnkx.one,REJECT
 DOMAIN-SUFFIX,lnkyuvtkam.com,REJECT
 DOMAIN-SUFFIX,lnlduy.golaclassics.co.kr,REJECT
 DOMAIN-SUFFIX,lnmaolzmttfxx.site,REJECT
@@ -179046,6 +179053,7 @@ DOMAIN-SUFFIX,milletappliancejeopardize.com,REJECT
 DOMAIN-SUFFIX,milletplentifulcommentary.com,REJECT
 DOMAIN-SUFFIX,milletscornifyflanker.cyou,REJECT
 DOMAIN-SUFFIX,millhouses.com,REJECT
+DOMAIN-SUFFIX,millida.net,REJECT
 DOMAIN-SUFFIX,millimeber.com,REJECT
 DOMAIN-SUFFIX,millionaireconscientious.com,REJECT
 DOMAIN-SUFFIX,millionairepilgrim.com,REJECT
@@ -180809,6 +180817,7 @@ DOMAIN-SUFFIX,moonads.net,REJECT
 DOMAIN-SUFFIX,mooncrustpizza.com,REJECT
 DOMAIN-SUFFIX,moondoghistrio.shop,REJECT
 DOMAIN-SUFFIX,moondust.moonshinestory.com,REJECT
+DOMAIN-SUFFIX,moonfeeling.com,REJECT
 DOMAIN-SUFFIX,moonicorn.network,REJECT
 DOMAIN-SUFFIX,moonlighthathel.org,REJECT
 DOMAIN-SUFFIX,moonlitpaxillioutwork.cfd,REJECT
@@ -181151,6 +181160,7 @@ DOMAIN-SUFFIX,movvx.accunit.cfd,REJECT
 DOMAIN-SUFFIX,movzfexeonufj.site,REJECT
 DOMAIN-SUFFIX,mowayazmagacp.space,REJECT
 DOMAIN-SUFFIX,mowcoordinateegypt.com,REJECT
+DOMAIN-SUFFIX,mowell.tech,REJECT
 DOMAIN-SUFFIX,mowersdebye.cyou,REJECT
 DOMAIN-SUFFIX,mowgloriousdeem.com,REJECT
 DOMAIN-SUFFIX,mowgoats.com,REJECT
@@ -194164,6 +194174,7 @@ DOMAIN-SUFFIX,papelonvangeli.cfd,REJECT
 DOMAIN-SUFFIX,papemz.rcwilley.com,REJECT
 DOMAIN-SUFFIX,papereruption.com,REJECT
 DOMAIN-SUFFIX,paperg.com,REJECT
+DOMAIN-SUFFIX,paperjig.com,REJECT
 DOMAIN-SUFFIX,papermonthlyalright.com,REJECT
 DOMAIN-SUFFIX,papi.look.360.cn,REJECT
 DOMAIN-SUFFIX,papia.zaifaonlineshop.infy.uk,REJECT
@@ -197261,6 +197272,7 @@ DOMAIN-SUFFIX,pipemanamoebic.cfd,REJECT
 DOMAIN-SUFFIX,pipemanbrew.cyou,REJECT
 DOMAIN-SUFFIX,pipemanfluencyserozem.qpon,REJECT
 DOMAIN-SUFFIX,pipemanwauchtshommack.cfd,REJECT
+DOMAIN-SUFFIX,pipeopal.com,REJECT
 DOMAIN-SUFFIX,piper.amocrm.ru,REJECT
 DOMAIN-SUFFIX,piperharmfuldeclaration.com,REJECT
 DOMAIN-SUFFIX,piperhoney.cyou,REJECT
@@ -197477,6 +197489,7 @@ DOMAIN-SUFFIX,pixel.biano.ro,REJECT
 DOMAIN-SUFFIX,pixel.bilinmedia.net,REJECT
 DOMAIN-SUFFIX,pixel.blivenyc.com,REJECT
 DOMAIN-SUFFIX,pixel.blog.hu,REJECT
+DOMAIN-SUFFIX,pixel.blokid.com,REJECT
 DOMAIN-SUFFIX,pixel.bridge.dooca.store,REJECT
 DOMAIN-SUFFIX,pixel.bullion.media,REJECT
 DOMAIN-SUFFIX,pixel.buzzfeed.com,REJECT
@@ -198378,6 +198391,7 @@ DOMAIN-SUFFIX,ploceglider.cfd,REJECT
 DOMAIN-SUFFIX,plodparticularly.com,REJECT
 DOMAIN-SUFFIX,plorexdry.com,REJECT
 DOMAIN-SUFFIX,plosiondilemmasalpids.qpon,REJECT
+DOMAIN-SUFFIX,plotbest.com,REJECT
 DOMAIN-SUFFIX,plotchvalises.qpon,REJECT
 DOMAIN-SUFFIX,plotedishome.rest,REJECT
 DOMAIN-SUFFIX,plotparent.com,REJECT
@@ -269116,6 +269130,7 @@ DOMAIN-SUFFIX,track.avacare.com,REJECT
 DOMAIN-SUFFIX,track.avatarhype.ai,REJECT
 DOMAIN-SUFFIX,track.avidata.de,REJECT
 DOMAIN-SUFFIX,track.avidlabs.ca,REJECT
+DOMAIN-SUFFIX,track.aws.vaudit.com,REJECT
 DOMAIN-SUFFIX,track.axolara.com,REJECT
 DOMAIN-SUFFIX,track.babycomfortbd.com,REJECT
 DOMAIN-SUFFIX,track.balneario.com,REJECT
@@ -277805,6 +277820,7 @@ DOMAIN-SUFFIX,umami.mcpgood.com,REJECT
 DOMAIN-SUFFIX,umami.mertwang.top,REJECT
 DOMAIN-SUFFIX,umami.napoboczu.pl,REJECT
 DOMAIN-SUFFIX,umami.nordiskehandel.cloud,REJECT
+DOMAIN-SUFFIX,umami.reelix.ac,REJECT
 DOMAIN-SUFFIX,umami.shiaqiang.cv,REJECT
 DOMAIN-SUFFIX,umami.stayspiced.com,REJECT
 DOMAIN-SUFFIX,umami.trackiq.com,REJECT
