@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48700
+# 条目数：48701
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -32353,6 +32353,7 @@ payload:
   - 'DOMAIN-SUFFIX,qwant.fr'
   - 'DOMAIN-SUFFIX,qwant.it'
   - 'DOMAIN-SUFFIX,qwen.ai'
+  - 'DOMAIN-SUFFIX,qwen.com'
   - 'DOMAIN-SUFFIX,qwenlm.ai'
   - 'DOMAIN-SUFFIX,qwertasdfg.myftp.biz'
   - 'DOMAIN-SUFFIX,qwertyuiopzxcvbnm.icu'

@@ -1,5 +1,5 @@
 #!name=NetPilot Shield
-#!desc=代理规则: 48853 ｜ 去广告规则: 254655
+#!desc=代理规则: 48854 ｜ 去广告规则: 254667
 # 由 NetPilot 转换器自 Shadowrocket 模块自动生成（Surge 合规版），源更新后自动同步，请勿手动编辑。
 
 [Rule]
@@ -32336,6 +32336,7 @@ DOMAIN-SUFFIX,qwant.de,PROXY
 DOMAIN-SUFFIX,qwant.fr,PROXY
 DOMAIN-SUFFIX,qwant.it,PROXY
 DOMAIN-SUFFIX,qwen.ai,PROXY
+DOMAIN-SUFFIX,qwen.com,PROXY
 DOMAIN-SUFFIX,qwenlm.ai,PROXY
 DOMAIN-SUFFIX,qwertasdfg.myftp.biz,PROXY
 DOMAIN-SUFFIX,qwertyuiopzxcvbnm.icu,PROXY
@@ -63335,6 +63336,7 @@ DOMAIN-SUFFIX,ahzrdogdenuok.site,REJECT
 DOMAIN-SUFFIX,ahzygy.thesteelshop.com,REJECT
 DOMAIN-SUFFIX,ai-assistant.yy.com,REJECT
 DOMAIN-SUFFIX,ai-model.yy.com,REJECT
+DOMAIN-SUFFIX,ai-sentiment.foundryco.app,REJECT
 DOMAIN-SUFFIX,ai.bioon.com,REJECT
 DOMAIN-SUFFIX,ai.idg.se,REJECT
 DOMAIN-SUFFIX,ai.mist.com,REJECT
@@ -116122,6 +116124,7 @@ DOMAIN-SUFFIX,experiments.sparanoid.net,REJECT
 DOMAIN-SUFFIX,experimentscalp.com,REJECT
 DOMAIN-SUFFIX,experimentsgarnishhalfbrother.com,REJECT
 DOMAIN-SUFFIX,expertcoueism.cfd,REJECT
+DOMAIN-SUFFIX,expertfang.com,REJECT
 DOMAIN-SUFFIX,expertinfluence.pro,REJECT
 DOMAIN-SUFFIX,expertland.net,REJECT
 DOMAIN-SUFFIX,experts.cutter.com,REJECT
@@ -120678,6 +120681,7 @@ DOMAIN-SUFFIX,footwear.ubmfashion.com,REJECT
 DOMAIN-SUFFIX,footweargrewshaped.com,REJECT
 DOMAIN-SUFFIX,foozlesopcode.qpon,REJECT
 DOMAIN-SUFFIX,fopduzolpqdue.space,REJECT
+DOMAIN-SUFFIX,fopkit.com,REJECT
 DOMAIN-SUFFIX,foplingstikine.cfd,REJECT
 DOMAIN-SUFFIX,foppedsnickgreenuk.cfd,REJECT
 DOMAIN-SUFFIX,fopperyrynds.com,REJECT
@@ -150626,6 +150630,7 @@ DOMAIN-SUFFIX,js.onclmng.com,REJECT
 DOMAIN-SUFFIX,js.passaro-de-fogo.biz,REJECT
 DOMAIN-SUFFIX,js.ptengine.jp,REJECT
 DOMAIN-SUFFIX,js.pulseinsights.com,REJECT
+DOMAIN-SUFFIX,js.px-cloud.net,REJECT
 DOMAIN-SUFFIX,js.ruiwen.com,REJECT
 DOMAIN-SUFFIX,js.shangxueba.com,REJECT
 DOMAIN-SUFFIX,js.shunqi.com,REJECT
@@ -153572,6 +153577,7 @@ DOMAIN-SUFFIX,kldtop.spartoo.pl,REJECT
 DOMAIN-SUFFIX,kldvkyjdvwcvp.online,REJECT
 DOMAIN-SUFFIX,kldynhhyayoya.space,REJECT
 DOMAIN-SUFFIX,kleding.veritas.be,REJECT
+DOMAIN-SUFFIX,kleekr.com,REJECT
 DOMAIN-SUFFIX,klefigaro.fr,REJECT
 DOMAIN-SUFFIX,klehj.saveti-za-zdravlje.com,REJECT
 DOMAIN-SUFFIX,kleigcapreolaortal.qpon,REJECT
@@ -197361,6 +197367,7 @@ DOMAIN-SUFFIX,pingclock.net,REJECT
 DOMAIN-SUFFIX,pingelethal.cfd,REJECT
 DOMAIN-SUFFIX,pingfore.qq.com,REJECT
 DOMAIN-SUFFIX,pingfore.soso.com,REJECT
+DOMAIN-SUFFIX,pingiris.com,REJECT
 DOMAIN-SUFFIX,pingma.qq.com,REJECT
 DOMAIN-SUFFIX,pingmeter.com,REJECT
 DOMAIN-SUFFIX,pingomatic.com,REJECT
@@ -198475,6 +198482,7 @@ DOMAIN-SUFFIX,playwarren.com,REJECT
 DOMAIN-SUFFIX,playwire.com,REJECT
 DOMAIN-SUFFIX,playzee.fr,REJECT
 DOMAIN-SUFFIX,playzipgames.co,REJECT
+DOMAIN-SUFFIX,plazabots.com,REJECT
 DOMAIN-SUFFIX,plbahldzxqmzj.online,REJECT
 DOMAIN-SUFFIX,plbcsd.vidaxl.se,REJECT
 DOMAIN-SUFFIX,plbocchtt.com,REJECT
@@ -200846,6 +200854,7 @@ DOMAIN-SUFFIX,prod.cm.publishers.advertising.a2z.com,REJECT
 DOMAIN-SUFFIX,prod.csr21.net.jumia.com.gh,REJECT
 DOMAIN-SUFFIX,prod.eulerian.io,REJECT
 DOMAIN-SUFFIX,prod.event.mwm-asset-manager.mwmwebapis.com,REJECT
+DOMAIN-SUFFIX,prod.events.mwm-publishing-platform.mwmwebapis.com,REJECT
 DOMAIN-SUFFIX,prod.ew.srp.navigacloud.com,REJECT
 DOMAIN-SUFFIX,prod.fennec.atp.fox,REJECT
 DOMAIN-SUFFIX,prod.html5-ads.vk-apps.com,REJECT
@@ -202168,6 +202177,7 @@ DOMAIN-SUFFIX,pumpedpurpose.com,REJECT
 DOMAIN-SUFFIX,pumpkin.abine.com,REJECT
 DOMAIN-SUFFIX,pumpkin.bellaandduke.com,REJECT
 DOMAIN-SUFFIX,pumpsblanked.com,REJECT
+DOMAIN-SUFFIX,punabuse.com,REJECT
 DOMAIN-SUFFIX,punamujabirusprisal.cfd,REJECT
 DOMAIN-SUFFIX,puncherr.com,REJECT
 DOMAIN-SUFFIX,punchmedia.ru,REJECT
@@ -205008,6 +205018,7 @@ DOMAIN-SUFFIX,quantcount.com,REJECT
 DOMAIN-SUFFIX,quantedmesquin.qpon,REJECT
 DOMAIN-SUFFIX,quantica900.com,REJECT
 DOMAIN-SUFFIX,quanticcoterie.cyou,REJECT
+DOMAIN-SUFFIX,quantifygolf.com,REJECT
 DOMAIN-SUFFIX,quantserve.com,REJECT
 DOMAIN-SUFFIX,quantum.newlindisability.com,REJECT
 DOMAIN-SUFFIX,quantumads.com,REJECT
@@ -214702,6 +214713,7 @@ DOMAIN-SUFFIX,saimon.nordesignsolution.com,REJECT
 DOMAIN-SUFFIX,saintcapacityyolk.com,REJECT
 DOMAIN-SUFFIX,saintemouthed.cyou,REJECT
 DOMAIN-SUFFIX,saintjealous.com,REJECT
+DOMAIN-SUFFIX,saintlytones.com,REJECT
 DOMAIN-SUFFIX,sainwertapr.com,REJECT
 DOMAIN-SUFFIX,saiphgnusfeuage.cyou,REJECT
 DOMAIN-SUFFIX,saipsoan.net,REJECT
@@ -254849,6 +254861,7 @@ DOMAIN-SUFFIX,stats.crewebo.de,REJECT
 DOMAIN-SUFFIX,stats.crosshair.dev,REJECT
 DOMAIN-SUFFIX,stats.cruisingpower.com,REJECT
 DOMAIN-SUFFIX,stats.crunchtime.fun,REJECT
+DOMAIN-SUFFIX,stats.crustat.com,REJECT
 DOMAIN-SUFFIX,stats.crypdit.com,REJECT
 DOMAIN-SUFFIX,stats.cuddlers.co.za,REJECT
 DOMAIN-SUFFIX,stats.curd.io,REJECT
