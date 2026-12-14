@@ -1,5 +1,5 @@
 #!name=NetPilot Shield
-#!desc=代理规则: 48854 ｜ 去广告规则: 255015
+#!desc=代理规则: 48854 ｜ 去广告规则: 255025
 # 由 NetPilot 转换器自 Shadowrocket 模块自动生成（Surge 合规版），源更新后自动同步，请勿手动编辑。
 
 [Rule]
@@ -84560,6 +84560,8 @@ DOMAIN-SUFFIX,cdn.visits.dqapis.com,REJECT
 DOMAIN-SUFFIX,cdn.vitrum-vinum.de,REJECT
 DOMAIN-SUFFIX,cdn.vpeag.com,REJECT
 DOMAIN-SUFFIX,cdn.waii2.com,REJECT
+DOMAIN-SUFFIX,cdn.warna-cloudinary.org,REJECT
+DOMAIN-SUFFIX,cdn.warnamedia.club,REJECT
 DOMAIN-SUFFIX,cdn.webdelivery.biz,REJECT
 DOMAIN-SUFFIX,cdn.webpushr.com,REJECT
 DOMAIN-SUFFIX,cdn.wenzhangba.cn,REJECT
@@ -126438,6 +126440,7 @@ DOMAIN-SUFFIX,globalwebads.com,REJECT
 DOMAIN-SUFFIX,globalwebindex.net,REJECT
 DOMAIN-SUFFIX,globalwoldsinc.com,REJECT
 DOMAIN-SUFFIX,globase.com,REJECT
+DOMAIN-SUFFIX,globeaqua.com,REJECT
 DOMAIN-SUFFIX,globedpinged.com,REJECT
 DOMAIN-SUFFIX,globel.co.uk,REJECT
 DOMAIN-SUFFIX,globeofnews.com,REJECT
@@ -199219,6 +199222,7 @@ DOMAIN-SUFFIX,podosupsurge.com,REJECT
 DOMAIN-SUFFIX,podph.mielleorganics.com,REJECT
 DOMAIN-SUFFIX,podsanise.cfd,REJECT
 DOMAIN-SUFFIX,podsolnu9hi10.com,REJECT
+DOMAIN-SUFFIX,podstudioapp.com,REJECT
 DOMAIN-SUFFIX,podurankodaked.click,REJECT
 DOMAIN-SUFFIX,podwarecystoid.cfd,REJECT
 DOMAIN-SUFFIX,poefd.bigbarker.com,REJECT
@@ -207229,6 +207233,7 @@ DOMAIN-SUFFIX,readnotify.com,REJECT
 DOMAIN-SUFFIX,readourminds.com,REJECT
 DOMAIN-SUFFIX,readpeak.com,REJECT
 DOMAIN-SUFFIX,readserv.com,REJECT
+DOMAIN-SUFFIX,readthisweb.com,REJECT
 DOMAIN-SUFFIX,readto.ru,REJECT
 DOMAIN-SUFFIX,ready.aljut.com,REJECT
 DOMAIN-SUFFIX,ready.capitalbankgroup.com,REJECT
@@ -228010,6 +228015,7 @@ DOMAIN-SUFFIX,sigillnigrous.com,REJECT
 DOMAIN-SUFFIX,sigma.cases.gg,REJECT
 DOMAIN-SUFFIX,sigma.litimes.org,REJECT
 DOMAIN-SUFFIX,sigma.tracking18cb.online,REJECT
+DOMAIN-SUFFIX,sigmawizard.com,REJECT
 DOMAIN-SUFFIX,sigmob.cn,REJECT
 DOMAIN-SUFFIX,signal.abyssbattery.com,REJECT
 DOMAIN-SUFFIX,signal.ads-gorilla.com,REJECT
@@ -235816,6 +235822,7 @@ DOMAIN-SUFFIX,soundmuseums.com,REJECT
 DOMAIN-SUFFIX,soundstocking.com,REJECT
 DOMAIN-SUFFIX,soup.themadisonpartners.com,REJECT
 DOMAIN-SUFFIX,soupiergalaxesedit.qpon,REJECT
+DOMAIN-SUFFIX,souptasting.com,REJECT
 DOMAIN-SUFFIX,soupy-objective.pro,REJECT
 DOMAIN-SUFFIX,soupystick.pro,REJECT
 DOMAIN-SUFFIX,source-66584305d5.mainpost.de,REJECT
@@ -275086,6 +275093,7 @@ DOMAIN-SUFFIX,truenat.bid,REJECT
 DOMAIN-SUFFIX,truepiggishgamori.cyou,REJECT
 DOMAIN-SUFFIX,trueprofit.io,REJECT
 DOMAIN-SUFFIX,trueroas.io,REJECT
+DOMAIN-SUFFIX,truescuba.com,REJECT
 DOMAIN-SUFFIX,trueselfkeys.com,REJECT
 DOMAIN-SUFFIX,truffeleveche.com,REJECT
 DOMAIN-SUFFIX,trugaze.io,REJECT
@@ -280896,6 +280904,7 @@ DOMAIN-SUFFIX,utm-campaign.com,REJECT
 DOMAIN-SUFFIX,utm.manialucrativa.com.br,REJECT
 DOMAIN-SUFFIX,utmcontadoronline.marciokellyton.com.br,REJECT
 DOMAIN-SUFFIX,utmjwd.mamasandpapas.com.kw,REJECT
+DOMAIN-SUFFIX,utmmanager.net,REJECT
 DOMAIN-SUFFIX,utmostsecond.com,REJECT
 DOMAIN-SUFFIX,utmostxu.com,REJECT
 DOMAIN-SUFFIX,utmpv.budclub.com,REJECT
@@ -294681,6 +294690,7 @@ DOMAIN-SUFFIX,xfyxtg.buyautoparts.com,REJECT
 DOMAIN-SUFFIX,xfyzaercjwtew.online,REJECT
 DOMAIN-SUFFIX,xfzcds.netprint.ru,REJECT
 DOMAIN-SUFFIX,xfziul.3jalbi.co.kr,REJECT
+DOMAIN-SUFFIX,xg.maidismsnackle.com,REJECT
 DOMAIN-SUFFIX,xg4ken.com,REJECT
 DOMAIN-SUFFIX,xg4zw7.zuhrn4xjhyq5wm.cyou,REJECT
 DOMAIN-SUFFIX,xgahbeklumki.com,REJECT
