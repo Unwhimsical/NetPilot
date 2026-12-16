@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48701
+# 条目数：48704
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -3084,6 +3084,7 @@ payload:
   - 'DOMAIN-SUFFIX,alfa.cash'
   - 'DOMAIN-SUFFIX,alfa.me'
   - 'DOMAIN-SUFFIX,alfabank.ru'
+  - 'DOMAIN-SUFFIX,alfabank.sale'
   - 'DOMAIN-SUFFIX,alfabank.st'
   - 'DOMAIN-SUFFIX,alfadirect.ru'
   - 'DOMAIN-SUFFIX,alfera.com.hk'
@@ -36660,6 +36661,7 @@ payload:
   - 'DOMAIN-SUFFIX,t-pulse.ru'
   - 'DOMAIN-SUFFIX,t-shirtat.com'
   - 'DOMAIN-SUFFIX,t-splines.com'
+  - 'DOMAIN-SUFFIX,t-static-wv.ru'
   - 'DOMAIN-SUFFIX,t-static.ru'
   - 'DOMAIN-SUFFIX,t-stekovka.ru'
   - 'DOMAIN-SUFFIX,t-tech.dev'
@@ -36865,6 +36867,7 @@ payload:
   - 'DOMAIN-SUFFIX,taylorfrancis.com'
   - 'DOMAIN-SUFFIX,tb-esim.ru'
   - 'DOMAIN-SUFFIX,tb.pro'
+  - 'DOMAIN-SUFFIX,tb.ru'
   - 'DOMAIN-SUFFIX,tb0083.com'
   - 'DOMAIN-SUFFIX,tb111.com'
   - 'DOMAIN-SUFFIX,tb2.net'
