@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48704
+# 条目数：48711
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -37839,6 +37839,7 @@ payload:
   - 'DOMAIN-SUFFIX,timetoast.com'
   - 'DOMAIN-SUFFIX,timeweb.cloud'
   - 'DOMAIN-SUFFIX,timeweb.com'
+  - 'DOMAIN-SUFFIX,timeweb.org'
   - 'DOMAIN-SUFFIX,timeweb.tech'
   - 'DOMAIN-SUFFIX,timewebcloud.kz'
   - 'DOMAIN-SUFFIX,timi1.me'
@@ -38742,6 +38743,8 @@ payload:
   - 'DOMAIN-SUFFIX,tw.vonvon.me'
   - 'DOMAIN-SUFFIX,tw.xiaoyakankan.com'
   - 'DOMAIN-SUFFIX,tw01.org'
+  - 'DOMAIN-SUFFIX,tw1.ru'
+  - 'DOMAIN-SUFFIX,tw1.su'
   - 'DOMAIN-SUFFIX,tw3399.com'
   - 'DOMAIN-SUFFIX,tw789.net'
   - 'DOMAIN-SUFFIX,tw985.com'
@@ -38752,6 +38755,7 @@ payload:
   - 'DOMAIN-SUFFIX,twavking.com'
   - 'DOMAIN-SUFFIX,twbbs.org'
   - 'DOMAIN-SUFFIX,twblogger.com'
+  - 'DOMAIN-SUFFIX,twc1.net'
   - 'DOMAIN-SUFFIX,twca.com.tw'
   - 'DOMAIN-SUFFIX,twcomix.com'
   - 'DOMAIN-SUFFIX,twcstorage.ru'
@@ -39182,6 +39186,7 @@ payload:
   - 'DOMAIN-SUFFIX,underhentai.net'
   - 'DOMAIN-SUFFIX,underlords.com'
   - 'DOMAIN-SUFFIX,underwoodammo.com'
+  - 'DOMAIN-SUFFIX,undetectable.ai'
   - 'DOMAIN-SUFFIX,undofilters.com'
   - 'DOMAIN-SUFFIX,unexplained-mysteries.com'
   - 'DOMAIN-SUFFIX,unext-info.jp'
@@ -41316,6 +41321,7 @@ payload:
   - 'DOMAIN-SUFFIX,webstagramsite.com'
   - 'DOMAIN-SUFFIX,webstatic-sea.mihoyo.com'
   - 'DOMAIN-SUFFIX,websurfingproxies.net'
+  - 'DOMAIN-SUFFIX,webtm.ru'
   - 'DOMAIN-SUFFIX,webtoons.com'
   - 'DOMAIN-SUFFIX,webtoonscorp.com'
   - 'DOMAIN-SUFFIX,webtranslateit.com'
@@ -47802,6 +47808,7 @@ payload:
   - 'DOMAIN-SUFFIX,youtrannytube.com'
   - 'DOMAIN-SUFFIX,youtu.be'
   - 'DOMAIN-SUFFIX,youtube'
+  - 'DOMAIN-SUFFIX,youtube-3rd-party.com'
   - 'DOMAIN-SUFFIX,youtube-cn.com'
   - 'DOMAIN-SUFFIX,youtube-converter.uk'
   - 'DOMAIN-SUFFIX,youtube-nocookie.com'
