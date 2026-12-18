@@ -1,5 +1,5 @@
 # NetPilot 代理过滤器（proxy）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48711
+# 条目数：48769
 host, 1password.drift.click, proxy
 host, a4e8s8k3.map2.ssl.hwcdn.net, proxy
 host, adobeereg.com, proxy
@@ -71,9 +71,11 @@ host, ntppool2.time.nl, proxy
 host, ocsp.microsoft.com, proxy
 host, oneocsp.microsoft.com, proxy
 host, ood.opsource.net, proxy
+host, openai.qualtrics.com, proxy
 host, packages.microsoft.com, proxy
 host, public-us-pingsx.api.clonoth.com, proxy
 host, q676790b.pmhcjk.com, proxy
+host, report.ap.yandex-net.ru, proxy
 host, rink.hockeyapp.net, proxy
 host, roovza-launches.appsflyersdk.com, proxy
 host, roovza.inapps.appsflyersdk.com, proxy
@@ -2338,6 +2340,7 @@ host-suffix, addyoutube.com, proxy
 host-suffix, adelaide.edu.au, proxy
 host-suffix, adelaidenow.com.au, proxy
 host-suffix, adf.lv, proxy
+host-suffix, adfox.ru, proxy
 host-suffix, adgoogle.net, proxy
 host-suffix, adguard-dns.com, proxy
 host-suffix, adguard-dns.io, proxy
@@ -2443,6 +2446,7 @@ host-suffix, adinst.com, proxy
 host-suffix, aditabio.com.tw, proxy
 host-suffix, adler.id.au, proxy
 host-suffix, admeld.com, proxy
+host-suffix, admetrica.ru, proxy
 host-suffix, admin.av9.cc, proxy
 host-suffix, admin.typeform.com, proxy
 host-suffix, adminforge.de, proxy
@@ -2500,10 +2504,15 @@ host-suffix, adpl.org.hk, proxy
 host-suffix, adporn.cc, proxy
 host-suffix, adpornu.xyz, proxy
 host-suffix, adrianato.com.br, proxy
+host-suffix, ads-pixiv.net, proxy
 host-suffix, ads-twitter.com, proxy
 host-suffix, ads.com.vn, proxy
+host-suffix, adsadvisor.io, proxy
 host-suffix, adseek.site, proxy
 host-suffix, adsense.com, proxy
+host-suffix, adsensecustomsearchads.com, proxy
+host-suffix, adsenseformobileapps.com, proxy
+host-suffix, adsgram.ai, proxy
 host-suffix, adskcloud.com, proxy
 host-suffix, adskcloud.net, proxy
 host-suffix, adskeng.net, proxy
@@ -2594,7 +2603,11 @@ host-suffix, adventofcode.com, proxy
 host-suffix, adventuresbydisney.com, proxy
 host-suffix, advertfan.com, proxy
 host-suffix, advertisercommunity.com, proxy
+host-suffix, advertiserscommunity.com, proxy
 host-suffix, advocate.com, proxy
+host-suffix, adwords-community.com, proxy
+host-suffix, adwords.com, proxy
+host-suffix, adwordsexpress.com, proxy
 host-suffix, adx.promo, proxy
 host-suffix, adyrna.kz, proxy
 host-suffix, ae86m.com, proxy
@@ -3940,6 +3953,8 @@ host-suffix, apornotube.net, proxy
 host-suffix, aporntv.com, proxy
 host-suffix, apornvideo.com, proxy
 host-suffix, apostolof.org, proxy
+host-suffix, app-ads-services.com, proxy
+host-suffix, app-analytics-services-att.com, proxy
 host-suffix, app-analytics-services.com, proxy
 host-suffix, app-dynamics.com, proxy
 host-suffix, app-measurement-cn.com, proxy
@@ -4341,6 +4356,7 @@ host-suffix, appstore.my, proxy
 host-suffix, appstore.ph, proxy
 host-suffix, apptjmp.com, proxy
 host-suffix, apptopia.com, proxy
+host-suffix, apptracer.ru, proxy
 host-suffix, appule.com, proxy
 host-suffix, appye.com, proxy
 host-suffix, appyq.com, proxy
@@ -7020,6 +7036,7 @@ host-suffix, bluedot.is.autonavi.com.gds.alibabadns.com, proxy
 host-suffix, bluefootcms.com, proxy
 host-suffix, bluehatil.com, proxy
 host-suffix, bluehatnights.com, proxy
+host-suffix, bluekai.com, proxy
 host-suffix, bluekoff.net, proxy
 host-suffix, bluemix.com, proxy
 host-suffix, bluemix.net, proxy
@@ -7869,6 +7886,7 @@ host-suffix, browsec.com, proxy
 host-suffix, browsehappy.com, proxy
 host-suffix, browser-intake-ap1-datadoghq.com, proxy
 host-suffix, browser-intake-datadoghq.com, proxy
+host-suffix, browser.events.data.msn.cn, proxy
 host-suffix, browser.kagi.com, proxy
 host-suffix, browser.run, proxy
 host-suffix, browsercam.com, proxy
@@ -9666,6 +9684,7 @@ host-suffix, claravenger.com, proxy
 host-suffix, clarify.io, proxy
 host-suffix, clarifyhk.com, proxy
 host-suffix, clarionproject.org, proxy
+host-suffix, clarity.ms, proxy
 host-suffix, clarivate.com, proxy
 host-suffix, clarivate.com.cn, proxy
 host-suffix, clarks.com, proxy
@@ -9722,7 +9741,6 @@ host-suffix, click2.com.br, proxy
 host-suffix, clickadilla.com, proxy
 host-suffix, clickedu.co.uk, proxy
 host-suffix, clickserve.cc-dt.com, proxy
-host-suffix, clickserver.googleads.com, proxy
 host-suffix, clicporn.com, proxy
 host-suffix, clicrbs.com.br, proxy
 host-suffix, client-api.arkoselabs.com, proxy
@@ -10736,6 +10754,7 @@ host-suffix, cwbook.com.tw, proxy
 host-suffix, cwcams.com, proxy
 host-suffix, cweb-pix.com, proxy
 host-suffix, cxacg.com, proxy
+host-suffix, cxhub.ru, proxy
 host-suffix, cxm.com, proxy
 host-suffix, cxzb.org.cn, proxy
 host-suffix, cxzz.net, proxy
@@ -11418,6 +11437,7 @@ host-suffix, deluxe.com.hk, proxy
 host-suffix, delvenetworks.com, proxy
 host-suffix, demandware.com, proxy
 host-suffix, demartinsrl.com.ar, proxy
+host-suffix, demdex.net, proxy
 host-suffix, demiplan.pt, proxy
 host-suffix, demo.ai4t.com, proxy
 host-suffix, demo.cenet.top, proxy
@@ -12287,6 +12307,9 @@ host-suffix, doubi.neocities.org, proxy
 host-suffix, doubibackup.com, proxy
 host-suffix, doubiyunbackup.com, proxy
 host-suffix, doubleclick-cn.net, proxy
+host-suffix, doubleclick.cn, proxy
+host-suffix, doubleclick.com, proxy
+host-suffix, doubleclick.ne.jp, proxy
 host-suffix, doubleclick.net, proxy
 host-suffix, doublethinklab.org, proxy
 host-suffix, doubmirror.cf, proxy
@@ -14129,6 +14152,7 @@ host-suffix, facebook30.com, proxy
 host-suffix, facebook30.net, proxy
 host-suffix, facebook30.org, proxy
 host-suffix, facebook4business.com, proxy
+host-suffix, facebookads.com, proxy
 host-suffix, facebookadvertisingsecrets.com, proxy
 host-suffix, facebookappcenter.info, proxy
 host-suffix, facebookappcenter.net, proxy
@@ -15389,6 +15413,7 @@ host-suffix, fouporno.com, proxy
 host-suffix, fourpetal.com, proxy
 host-suffix, fourthinternational.org, proxy
 host-suffix, fourthns.systems, proxy
+host-suffix, fout.jp, proxy
 host-suffix, fox, proxy
 host-suffix, fox-corporation.com, proxy
 host-suffix, fox-news.com, proxy
@@ -17199,6 +17224,7 @@ host-suffix, gmodules.com, proxy
 host-suffix, gmoney.org, proxy
 host-suffix, gmopg.jp, proxy
 host-suffix, gmosign.com, proxy
+host-suffix, gmossp-sp.jp, proxy
 host-suffix, gmossp.jp, proxy
 host-suffix, gmp4.com, proxy
 host-suffix, gmpg.org, proxy
@@ -17607,8 +17633,12 @@ host-suffix, google.vn, proxy
 host-suffix, google.vu, proxy
 host-suffix, google.ws, proxy
 host-suffix, googleacquisitionmigration.com, proxy
+host-suffix, googleadapis.com, proxy
+host-suffix, googleads-cn.com, proxy
+host-suffix, googleads.com, proxy
 host-suffix, googleadservices-cn.com, proxy
 host-suffix, googleadservices.com, proxy
+host-suffix, googleadsserving.cn, proxy
 host-suffix, googleanalytics.com, proxy
 host-suffix, googleapis-cn.com, proxy
 host-suffix, googleapis.cn, proxy
@@ -19944,6 +19974,7 @@ host-suffix, i-book.net, proxy
 host-suffix, i-cable.com, proxy
 host-suffix, i-cablecomm.com, proxy
 host-suffix, i-meihua.com, proxy
+host-suffix, i-mobile.co.jp, proxy
 host-suffix, i-o-u.info, proxy
 host-suffix, i-park.com, proxy
 host-suffix, i-scmp.com, proxy
@@ -20499,6 +20530,7 @@ host-suffix, iltk.org, proxy
 host-suffix, ilu.com.hk, proxy
 host-suffix, ilvpn.com, proxy
 host-suffix, ilyasqadri.com, proxy
+host-suffix, im-apps.net, proxy
 host-suffix, im.fpcetg.com.tw, proxy
 host-suffix, im1music.net, proxy
 host-suffix, im68.com, proxy
@@ -20594,6 +20626,7 @@ host-suffix, imouto.aws.af.cm, proxy
 host-suffix, imovie.eu, proxy
 host-suffix, imoviegallery.com, proxy
 host-suffix, imoviestage.com, proxy
+host-suffix, impact-ad.jp, proxy
 host-suffix, impactdesignhub.com, proxy
 host-suffix, impactgaming.com, proxy
 host-suffix, impala.pt, proxy
@@ -23366,6 +23399,7 @@ host-suffix, lacote.ch, proxy
 host-suffix, ladbrokes.com, proxy
 host-suffix, ladiaria.com.uy, proxy
 host-suffix, ladies.com, proxy
+host-suffix, ladsp.com, proxy
 host-suffix, lady.5article.com, proxy
 host-suffix, ladybaba.net, proxy
 host-suffix, ladyboygloryhole.com, proxy
@@ -25643,6 +25677,8 @@ host-suffix, mickey.tv, proxy
 host-suffix, mickybells.com, proxy
 host-suffix, micloud.tw, proxy
 host-suffix, micoach.com, proxy
+host-suffix, microad.co.jp, proxy
+host-suffix, microad.jp, proxy
 host-suffix, microban.com, proxy
 host-suffix, microbirth.teachable.com, proxy
 host-suffix, microbit.org, proxy
@@ -25695,6 +25731,7 @@ host-suffix, microsoft.vn, proxy
 host-suffix, microsoft365.com, proxy
 host-suffix, microsoftaccountguard.com, proxy
 host-suffix, microsoftadc.com, proxy
+host-suffix, microsoftads.com, proxy
 host-suffix, microsoftadvertising.com, proxy
 host-suffix, microsoftadvertisingregionalawards.com, proxy
 host-suffix, microsoftaffiliates.com, proxy
@@ -26359,6 +26396,7 @@ host-suffix, mobilepornmovies.com, proxy
 host-suffix, mobileview.page, proxy
 host-suffix, mobilevrxxx.com, proxy
 host-suffix, mobileways.de, proxy
+host-suffix, mobilism.org, proxy
 host-suffix, mobimon.com.tw, proxy
 host-suffix, mobizone.com.pk, proxy
 host-suffix, mobmyanmar.com, proxy
@@ -26860,6 +26898,7 @@ host-suffix, ms4dre.com, proxy
 host-suffix, ms52.ml, proxy
 host-suffix, ms61l2v1yn.chaolu.shop, proxy
 host-suffix, msa-it.org, proxy
+host-suffix, msads.net, proxy
 host-suffix, msauth.net, proxy
 host-suffix, mschallenge2018.com, proxy
 host-suffix, msdn.com, proxy
@@ -27095,6 +27134,7 @@ host-suffix, my45.com, proxy
 host-suffix, my9nj.com, proxy
 host-suffix, myaccount.ultima-markets.com, proxy
 host-suffix, myaccountglobalcash.com, proxy
+host-suffix, myadx.net, proxy
 host-suffix, myamateurgirls.net, proxy
 host-suffix, myamateurtv.com, proxy
 host-suffix, myangelsescorts.com, proxy
@@ -27635,6 +27675,7 @@ host-suffix, nekora.main.jp, proxy
 host-suffix, nekoslovakia.net, proxy
 host-suffix, nekoxxx.com, proxy
 host-suffix, nelnet.com, proxy
+host-suffix, nelreports.net, proxy
 host-suffix, nemoshirt.com, proxy
 host-suffix, nemoworld.net, proxy
 host-suffix, nenastran.com, proxy
@@ -29421,6 +29462,7 @@ host-suffix, open.firstory.me, proxy
 host-suffix, openai-api.arkoselabs.com, proxy
 host-suffix, openai.com, proxy
 host-suffix, openai.org, proxy
+host-suffix, openaifoundation.org, proxy
 host-suffix, openaimerge.com, proxy
 host-suffix, openaked.com, proxy
 host-suffix, openamt.com, proxy
@@ -32352,6 +32394,7 @@ host-suffix, qwant.com, proxy
 host-suffix, qwant.de, proxy
 host-suffix, qwant.fr, proxy
 host-suffix, qwant.it, proxy
+host-suffix, qwapi.com, proxy
 host-suffix, qwen.ai, proxy
 host-suffix, qwen.com, proxy
 host-suffix, qwenlm.ai, proxy
@@ -33651,6 +33694,8 @@ host-suffix, samoporno.com, proxy
 host-suffix, samsforum.com, proxy
 host-suffix, samsung, proxy
 host-suffix, samsung.com, proxy
+host-suffix, samsungadhub.com, proxy
+host-suffix, samsungads.com, proxy
 host-suffix, samsungapps.com, proxy
 host-suffix, samsungcloud.com, proxy
 host-suffix, samsungconsent.com, proxy
@@ -34239,6 +34284,7 @@ host-suffix, services-apple.net, proxy
 host-suffix, services-exchange.com, proxy
 host-suffix, serviceshp.com, proxy
 host-suffix, servicetalk.io, proxy
+host-suffix, serving-sys.com, proxy
 host-suffix, serviporno.com, proxy
 host-suffix, serx.ml, proxy
 host-suffix, sesawe.net, proxy
@@ -35267,6 +35313,7 @@ host-suffix, snabelen.no, proxy
 host-suffix, snap-dev.net, proxy
 host-suffix, snap-telemetry.io, proxy
 host-suffix, snap.com, proxy
+host-suffix, snapads.com, proxy
 host-suffix, snapchat.com, proxy
 host-suffix, snapcraft.io, proxy
 host-suffix, snapdragon.cn, proxy
@@ -35324,6 +35371,7 @@ host-suffix, socaltibet.org, proxy
 host-suffix, soccerfanz.com.my, proxy
 host-suffix, soccerfinancier.ca, proxy
 host-suffix, soccermatchpass.com, proxy
+host-suffix, socdm.com, proxy
 host-suffix, socel.net, proxy
 host-suffix, social.com, proxy
 host-suffix, social.datalabour.com, proxy
@@ -36691,6 +36739,7 @@ host-suffix, t7mel.net, proxy
 host-suffix, taa-usa.org, proxy
 host-suffix, taaze.tw, proxy
 host-suffix, tabasco.ch, proxy
+host-suffix, tabbit.ai, proxy
 host-suffix, tabletmag.com, proxy
 host-suffix, taboodude.com, proxy
 host-suffix, taboola.com, proxy
@@ -38235,6 +38284,7 @@ host-suffix, tpprc.org, proxy
 host-suffix, tps.bus.flnet.org, proxy
 host-suffix, tr.com, proxy
 host-suffix, tr.im, proxy
+host-suffix, trace-flow.ru, proxy
 host-suffix, tracfone.com, proxy
 host-suffix, tracker.bt4g.com, proxy
 host-suffix, tracker.gg, proxy
@@ -38545,6 +38595,7 @@ host-suffix, tubemania.org, proxy
 host-suffix, tubemate.cc, proxy
 host-suffix, tubemature.tv, proxy
 host-suffix, tubemilf.com, proxy
+host-suffix, tubemogul.com, proxy
 host-suffix, tubemovies4k.com, proxy
 host-suffix, tubemp3.biz, proxy
 host-suffix, tubeninja.net, proxy
@@ -40292,6 +40343,7 @@ host-suffix, viyoutube.com, proxy
 host-suffix, vjav.com, proxy
 host-suffix, vjmedia.com.hk, proxy
 host-suffix, vjth.club, proxy
+host-suffix, vk-analytics.ru, proxy
 host-suffix, vk-apps.com, proxy
 host-suffix, vk-apps.ru, proxy
 host-suffix, vk-cdn.me, proxy
@@ -41326,6 +41378,8 @@ host-suffix, webtoonscorp.com, proxy
 host-suffix, webtranslateit.com, proxy
 host-suffix, webtunnel.org, proxy
 host-suffix, webtype.com, proxy
+host-suffix, webvisor.com, proxy
+host-suffix, webvisor.org, proxy
 host-suffix, webwarper.net, proxy
 host-suffix, wechatlawsuit.com, proxy
 host-suffix, wee1.xxxy.biz, proxy
@@ -47187,6 +47241,7 @@ host-suffix, yachtcpm.com.ar, proxy
 host-suffix, yaddal.tv, proxy
 host-suffix, yadi.sk, proxy
 host-suffix, yadori.club, proxy
+host-suffix, yads.tech, proxy
 host-suffix, yaeby.info, proxy
 host-suffix, yaeby.pro, proxy
 host-suffix, yag9.mrslove.com, proxy
@@ -47371,6 +47426,7 @@ host-suffix, yamyhub.com, proxy
 host-suffix, yande.re, proxy
 host-suffix, yandex, proxy
 host-suffix, yandex-bank.net, proxy
+host-suffix, yandex-metrica.ru, proxy
 host-suffix, yandex-team.com, proxy
 host-suffix, yandex-team.ru, proxy
 host-suffix, yandex.aero, proxy
@@ -47421,12 +47477,14 @@ host-suffix, yandexdataschool.com, proxy
 host-suffix, yandexdataschool.ru, proxy
 host-suffix, yandexgo.com, proxy
 host-suffix, yandexlyceum.ru, proxy
+host-suffix, yandexmetrica.com, proxy
 host-suffix, yandexwebcache.net, proxy
 host-suffix, yandexwebcache.org, proxy
 host-suffix, yangguangwei.com, proxy
 host-suffix, yanghengjun.com, proxy
 host-suffix, yanghin.net, proxy
 host-suffix, yangjianli.com, proxy
+host-suffix, yango-ads.com, proxy
 host-suffix, yango-b2b.com, proxy
 host-suffix, yango-team.com, proxy
 host-suffix, yango-tech.com, proxy
