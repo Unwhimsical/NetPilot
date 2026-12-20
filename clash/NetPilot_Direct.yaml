@@ -1,5 +1,5 @@
 # NetPilot 直连规则集（DIRECT）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：111436
+# 条目数：111437
 payload:
   - 'DOMAIN,2mdn-cn.net'
   - 'DOMAIN,2mdn.net'
@@ -35000,6 +35000,7 @@ payload:
   - 'DOMAIN-SUFFIX,flash8.net'
   - 'DOMAIN-SUFFIX,flash8f.com'
   - 'DOMAIN-SUFFIX,flashcat.cloud'
+  - 'DOMAIN-SUFFIX,flashduty.com'
   - 'DOMAIN-SUFFIX,flashgame163.com'
   - 'DOMAIN-SUFFIX,flashgene.com'
   - 'DOMAIN-SUFFIX,flashkrypton.com'
