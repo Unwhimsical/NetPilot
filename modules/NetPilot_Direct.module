@@ -10,18 +10,6 @@
 
 [Rule]
 
-# CDN 后缀直连（2026-12-25 手动添加，配合 direct-dns-server 腾讯解析）
-DOMAIN-SUFFIX,qpic.cn,DIRECT
-DOMAIN-SUFFIX,qlogo.cn,DIRECT
-DOMAIN-SUFFIX,gtimg.cn,DIRECT
-DOMAIN-SUFFIX,mzstatic.com,DIRECT
-DOMAIN-SUFFIX,aaplimg.com,DIRECT
-DOMAIN-SUFFIX,cdn-apple.com,DIRECT
-DOMAIN-SUFFIX,tbcdn.cn,DIRECT
-DOMAIN-SUFFIX,akamaized.net,DIRECT
-DOMAIN-SUFFIX,cloudfront.net,DIRECT
-DOMAIN-SUFFIX,fastly.net,DIRECT
-DOMAIN-SUFFIX,hwcdn.net,DIRECT
 
 DOMAIN,2mdn-cn.net,DIRECT
 DOMAIN,2mdn.net,DIRECT
