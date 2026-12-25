@@ -69,12 +69,7 @@ FORCE_APPEND = True
 SKIP_EXISTING_JS = True
 
 FORCE_PROXY_DOMAINS = [
-    "gs-loc.apple.com",
-    "gs-loc-cn.apple.com",
-    "gsp-ssl.ls.apple.com",
-    "bluedot.is.autonavi.com",
-    "bluedot.is.autonavi.com.gds.alibabadns.com",
-    # Siri / Apple Intelligence 走代理（2026-11-09 用户要求）
+    # Siri / Apple Intelligence
     "siri.apple.com",
     "guzzoni.apple.com",
 ]

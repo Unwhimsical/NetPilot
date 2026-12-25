@@ -9,6 +9,8 @@
 # 直连规则总数: 111457
 
 [Rule]
+DOMAIN-SUFFIX,siri.apple.com,PROXY
+DOMAIN-SUFFIX,guzzoni.apple.com,PROXY
 
 DOMAIN,2mdn-cn.net,DIRECT
 DOMAIN,2mdn.net,DIRECT
