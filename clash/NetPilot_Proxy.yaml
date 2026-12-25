@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48812
+# 条目数：48817
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -6539,6 +6539,7 @@ payload:
   - 'DOMAIN-SUFFIX,binance.vision'
   - 'DOMAIN-SUFFIX,binanceapi.com'
   - 'DOMAIN-SUFFIX,binancecnt.com'
+  - 'DOMAIN-SUFFIX,binancefuture.com'
   - 'DOMAIN-SUFFIX,binanceru.net'
   - 'DOMAIN-SUFFIX,binancezh.be'
   - 'DOMAIN-SUFFIX,binancezh.biz'
@@ -11438,6 +11439,7 @@ payload:
   - 'DOMAIN-SUFFIX,delltechnologies.com'
   - 'DOMAIN-SUFFIX,delltechnologiescapital.com'
   - 'DOMAIN-SUFFIX,delltechnologiesworld.com'
+  - 'DOMAIN-SUFFIX,delta-dubbing.online'
   - 'DOMAIN-SUFFIX,delta.chat'
   - 'DOMAIN-SUFFIX,deltacredit.ru'
   - 'DOMAIN-SUFFIX,deluxe.com.hk'
@@ -32889,6 +32891,7 @@ payload:
   - 'DOMAIN-SUFFIX,redditspace.com'
   - 'DOMAIN-SUFFIX,redditstatic.com'
   - 'DOMAIN-SUFFIX,redditstatus.com'
+  - 'DOMAIN-SUFFIX,reddituploads.com'
   - 'DOMAIN-SUFFIX,reddpics.com'
   - 'DOMAIN-SUFFIX,redfaptube.com'
   - 'DOMAIN-SUFFIX,redflagdeals.com'
@@ -39846,6 +39849,7 @@ payload:
   - 'DOMAIN-SUFFIX,veporno.net'
   - 'DOMAIN-SUFFIX,veporns.com'
   - 'DOMAIN-SUFFIX,vercal.app'
+  - 'DOMAIN-SUFFIX,vercel-analytics.com'
   - 'DOMAIN-SUFFIX,vercel-dns.com'
   - 'DOMAIN-SUFFIX,vercel-insights.com'
   - 'DOMAIN-SUFFIX,vercel-status.com'
@@ -39855,6 +39859,7 @@ payload:
   - 'DOMAIN-SUFFIX,vercel.com'
   - 'DOMAIN-SUFFIX,vercel.dev'
   - 'DOMAIN-SUFFIX,vercel.events'
+  - 'DOMAIN-SUFFIX,vercel.link'
   - 'DOMAIN-SUFFIX,vercel.live'
   - 'DOMAIN-SUFFIX,vercel.pub'
   - 'DOMAIN-SUFFIX,vercel.sh'
