@@ -1,99 +1,99 @@
 {
   "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module": {
     "total_success": 244,
-    "total_fail": 0,
-    "consecutive_fail": 0,
+    "total_fail": 1,
+    "consecutive_fail": 1,
     "last_success": "2026-12-26 18:47:50",
-    "last_fail": null,
-    "last_error": null,
-    "status": "healthy"
+    "last_fail": "2026-12-27 04:00:13",
+    "last_error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module",
+    "status": "warning"
   },
   "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module": {
     "total_success": 244,
-    "total_fail": 0,
-    "consecutive_fail": 0,
+    "total_fail": 1,
+    "consecutive_fail": 1,
     "last_success": "2026-12-26 18:47:57",
-    "last_fail": null,
-    "last_error": null,
-    "status": "healthy"
+    "last_fail": "2026-12-27 04:00:23",
+    "last_error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
+    "status": "warning"
   },
   "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule": {
     "total_success": 244,
-    "total_fail": 0,
-    "consecutive_fail": 0,
+    "total_fail": 1,
+    "consecutive_fail": 1,
     "last_success": "2026-12-26 18:47:57",
-    "last_fail": null,
-    "last_error": null,
-    "status": "healthy"
+    "last_fail": "2026-12-27 04:00:23",
+    "last_error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule",
+    "status": "warning"
   },
   "https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/refs/heads/main/sr_app_ad.module": {
-    "total_success": 244,
+    "total_success": 245,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:47:58",
+    "last_success": "2026-12-27 04:00:24",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
   },
   "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/refs/heads/main/modules/startingad.module": {
-    "total_success": 244,
+    "total_success": 245,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:47:58",
+    "last_success": "2026-12-27 04:00:25",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
   },
   "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module": {
-    "total_success": 244,
+    "total_success": 245,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:47:59",
+    "last_success": "2026-12-27 04:00:26",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
   },
   "https://raw.githubusercontent.com/Unwhimsical/NetPilot/refs/heads/main/modules/%E6%B5%8B%E8%AF%95.module": {
     "total_success": 244,
-    "total_fail": 0,
-    "consecutive_fail": 0,
+    "total_fail": 1,
+    "consecutive_fail": 1,
     "last_success": "2026-12-26 18:47:59",
-    "last_fail": null,
-    "last_error": null,
-    "status": "healthy"
+    "last_fail": "2026-12-27 04:00:26",
+    "last_error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Unwhimsical/NetPilot/refs/heads/main/modules/%E6%B5%8B%E8%AF%95.module",
+    "status": "warning"
   },
   "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneAntiAds.list": {
-    "total_success": 244,
+    "total_success": 245,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:47:59",
+    "last_success": "2026-12-27 04:00:26",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
   },
   "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_top500_banlist_ad.conf": {
-    "total_success": 83,
+    "total_success": 84,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:47:58",
+    "last_success": "2026-12-27 04:00:24",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
   },
   "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf": {
-    "total_success": 83,
+    "total_success": 84,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:47:58",
+    "last_success": "2026-12-27 04:00:24",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
   },
   "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf": {
-    "total_success": 83,
+    "total_success": 84,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:47:59",
+    "last_success": "2026-12-27 04:00:26",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
@@ -117,21 +117,21 @@
     "status": "healthy"
   },
   "https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/AdBlock.module": {
-    "total_success": 51,
+    "total_success": 52,
     "total_fail": 0,
     "consecutive_fail": 0,
-    "last_success": "2026-12-26 18:48:00",
+    "last_success": "2026-12-27 04:00:27",
     "last_fail": null,
     "last_error": null,
     "status": "healthy"
   },
   "https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/adultraplus.module": {
     "total_success": 51,
-    "total_fail": 0,
-    "consecutive_fail": 0,
+    "total_fail": 1,
+    "consecutive_fail": 1,
     "last_success": "2026-12-26 18:48:00",
-    "last_fail": null,
-    "last_error": null,
-    "status": "healthy"
+    "last_fail": "2026-12-27 04:00:27",
+    "last_error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Unwhimsical/NetPilot/main/modules/vendor/yfamilys/adultraplus.module",
+    "status": "warning"
   }
 }
