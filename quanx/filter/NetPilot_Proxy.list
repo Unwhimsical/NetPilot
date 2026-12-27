@@ -1,5 +1,5 @@
 # NetPilot 代理过滤器（proxy）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48818
+# 条目数：48838
 host, 1password.drift.click, proxy
 host, a4e8s8k3.map2.ssl.hwcdn.net, proxy
 host, adobeereg.com, proxy
@@ -28,6 +28,7 @@ host, crl.microsoft.com, proxy
 host, crl.versign.net, proxy
 host, databank.worldbank.org, proxy
 host, datarouter.apps.netherrealm.com, proxy
+host, dejavu.apple.com, proxy
 host, deutschewelle.h-cdn.com, proxy
 host, developer.microsoft.com, proxy
 host, dl.begellhouse.com, proxy
@@ -98,6 +99,8 @@ host, rsshub.umzzz.com, proxy
 host, rsshub.woodland.cafe, proxy
 host, rsshub2.asailor.org, proxy
 host, self.events.data.microsoft.com, proxy
+host, sequoia.apple.com, proxy
+host, siri-common.apple.com, proxy
 host, stdtime.gov.hk, proxy
 host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, proxy
 host, supercell.helpshift.com, proxy
@@ -3738,6 +3741,7 @@ host-suffix, annas-archive.org, proxy
 host-suffix, annas-archive.pk, proxy
 host-suffix, annas-archive.pm, proxy
 host-suffix, annstores.net, proxy
+host-suffix, anntw.com, proxy
 host-suffix, annualpelvicexam.com, proxy
 host-suffix, annualreviews.org, proxy
 host-suffix, anobii.com, proxy
@@ -3868,6 +3872,7 @@ host-suffix, api-extractor.com, proxy
 host-suffix, api-hy.blueredrss.org, proxy
 host-suffix, api-iot-dev.eu-de.mybluemix.net, proxy
 host-suffix, api-oversea.interpark.com, proxy
+host-suffix, api-siri-prod.apple.com, proxy
 host-suffix, api.0-0.pro, proxy
 host-suffix, api.ai, proxy
 host-suffix, api.arcadia.pncle8.com, proxy
@@ -8958,6 +8963,7 @@ host-suffix, cdnmail.ru, proxy
 host-suffix, cdnmhws.cc, proxy
 host-suffix, cdnmhwscc.vip, proxy
 host-suffix, cdnpure.com, proxy
+host-suffix, cdns.com.tw, proxy
 host-suffix, cdnuc.vip, proxy
 host-suffix, cdnvideo.ru, proxy
 host-suffix, cdnvideohub.com, proxy
@@ -9291,6 +9297,7 @@ host-suffix, chess.com, proxy
 host-suffix, chesscomfiles.com, proxy
 host-suffix, chevrolet.com, proxy
 host-suffix, chhongbi.org, proxy
+host-suffix, chiangraitimes.com, proxy
 host-suffix, chianxv.buzz, proxy
 host-suffix, chibabank.co.jp, proxy
 host-suffix, chibakogyo-bank.co.jp, proxy
@@ -9971,6 +9978,7 @@ host-suffix, cnet.co.kr, proxy
 host-suffix, cnet.com, proxy
 host-suffix, cnet.de, proxy
 host-suffix, cnetfrance.fr, proxy
+host-suffix, cnews.com.tw, proxy
 host-suffix, cnfilms.net, proxy
 host-suffix, cngkfxprime.com, proxy
 host-suffix, cni.lol, proxy
@@ -11258,6 +11266,7 @@ host-suffix, degruyter.com, proxy
 host-suffix, degyax.com, proxy
 host-suffix, deinesexfilme.com, proxy
 host-suffix, deja.com, proxy
+host-suffix, dejavu.apple.com, proxy
 host-suffix, del.com, proxy
 host-suffix, del.com.br, proxy
 host-suffix, delaynomo.re, proxy
@@ -22076,6 +22085,7 @@ host-suffix, jbo61.com, proxy
 host-suffix, jbo87.com, proxy
 host-suffix, jbo878.com, proxy
 host-suffix, jbo9.com, proxy
+host-suffix, jbpress.ismedia.jp, proxy
 host-suffix, jbtalks.cc, proxy
 host-suffix, jburl.top, proxy
 host-suffix, jc11.tw, proxy
@@ -22715,6 +22725,7 @@ host-suffix, kan-be.com, proxy
 host-suffix, kan-ju.net, proxy
 host-suffix, kan-tv.com, proxy
 host-suffix, kanald.com.tr, proxy
+host-suffix, kanaloco.jp, proxy
 host-suffix, kanav.info, proxy
 host-suffix, kangbo.io, proxy
 host-suffix, kangfuzhe.org, proxy
@@ -27884,6 +27895,7 @@ host-suffix, news.mn, proxy
 host-suffix, news.mt.co.kr, proxy
 host-suffix, news.net.au, proxy
 host-suffix, news.nmu.edu, proxy
+host-suffix, news.ntv.co.jp, proxy
 host-suffix, news.pts.org.tw, proxy
 host-suffix, news.seehua.com, proxy
 host-suffix, news.shijiezhou.com, proxy
@@ -31711,6 +31723,7 @@ host-suffix, presentationzen.com, proxy
 host-suffix, presentdangerchina.org, proxy
 host-suffix, president-ksgov.net, proxy
 host-suffix, president.ir, proxy
+host-suffix, president.jp, proxy
 host-suffix, presidentlee.tw, proxy
 host-suffix, presikheaven.nl, proxy
 host-suffix, press.org, proxy
@@ -34275,6 +34288,7 @@ host-suffix, seqing.one, proxy
 host-suffix, seqingwangzhan.pro, proxy
 host-suffix, seqingx.com, proxy
 host-suffix, sequence.com, proxy
+host-suffix, sequoia.apple.com, proxy
 host-suffix, ser7.cc, proxy
 host-suffix, serakon.com, proxy
 host-suffix, serasaexperian.net, proxy
@@ -35078,6 +35092,7 @@ host-suffix, siport.com, proxy
 host-suffix, sipriyearbook.org, proxy
 host-suffix, sirenxxxstudios.com, proxy
 host-suffix, sirevision.com, proxy
+host-suffix, siri-common.apple.com, proxy
 host-suffix, siri.apple.com, proxy
 host-suffix, siri.com, proxy
 host-suffix, sis.la, proxy
@@ -35257,6 +35272,7 @@ host-suffix, slixa.ch, proxy
 host-suffix, slixa.com, proxy
 host-suffix, slobodnaevropa.mk, proxy
 host-suffix, slotbitches.com, proxy
+host-suffix, slownews.com, proxy
 host-suffix, sltrib.com, proxy
 host-suffix, slushpool.com, proxy
 host-suffix, slutinspection.com, proxy
@@ -35295,6 +35311,7 @@ host-suffix, smartexpos.com, proxy
 host-suffix, smartfea.com, proxy
 host-suffix, smartline.com.au, proxy
 host-suffix, smartnastran.com, proxy
+host-suffix, smartnews.com, proxy
 host-suffix, smartone.com, proxy
 host-suffix, smartoneholdings.com, proxy
 host-suffix, smartonerobotics.com, proxy
@@ -36834,6 +36851,7 @@ host-suffix, taiwanplus.com, proxy
 host-suffix, taiwans.tw, proxy
 host-suffix, taiwansex.tw, proxy
 host-suffix, taiwant1.sportsbet.io, proxy
+host-suffix, taiwantimes.com.tw, proxy
 host-suffix, taiwantoday.tw, proxy
 host-suffix, taiwantp.net, proxy
 host-suffix, taiwantt.org.tw, proxy
@@ -36921,6 +36939,7 @@ host-suffix, target, proxy
 host-suffix, target.com, proxy
 host-suffix, targetimg1.com, proxy
 host-suffix, tarkov.com, proxy
+host-suffix, taronews.tw, proxy
 host-suffix, tarot.com, proxy
 host-suffix, tarpit.fun, proxy
 host-suffix, tarr.uspto.gov, proxy
@@ -37299,9 +37318,11 @@ host-suffix, thai-xxx.com, proxy
 host-suffix, thai69.com, proxy
 host-suffix, thaichix.com, proxy
 host-suffix, thaicuties.com, proxy
+host-suffix, thaiexaminer.com, proxy
 host-suffix, thaigirls.net, proxy
 host-suffix, thaigirls100.net, proxy
 host-suffix, thailandacademy.com, proxy
+host-suffix, thaipbsworld.com, proxy
 host-suffix, thaipornhd.com, proxy
 host-suffix, thaipublica.org, proxy
 host-suffix, thaiswinger.com, proxy
@@ -38995,6 +39016,7 @@ host-suffix, tx.me, proxy
 host-suffix, tx2600.net, proxy
 host-suffix, tx5254.com, proxy
 host-suffix, tx9993.com, proxy
+host-suffix, txbiz.tv-tokyo.co.jp, proxy
 host-suffix, txcloud.net, proxy
 host-suffix, txdirectv.com, proxy
 host-suffix, txoxvnwbpv.629659.xyz, proxy
@@ -43023,7 +43045,6 @@ host-suffix, www.ccue.ca, proxy
 host-suffix, www.ccvoice.ca, proxy
 host-suffix, www.ccworld.us, proxy
 host-suffix, www.cdinesh.in, proxy
-host-suffix, www.cdns.com.tw, proxy
 host-suffix, www.cdu.de, proxy
 host-suffix, www.cehs.net, proxy
 host-suffix, www.centermold.com.tw, proxy
@@ -44233,7 +44254,6 @@ host-suffix, www.kahnmacau.com, proxy
 host-suffix, www.kaizty.com, proxy
 host-suffix, www.kaka1234.net, proxy
 host-suffix, www.kalaoke.com.tw, proxy
-host-suffix, www.kanaloco.jp, proxy
 host-suffix, www.kangrong.com.tw, proxy
 host-suffix, www.kanjukumania.com, proxy
 host-suffix, www.kanunu8.com, proxy
