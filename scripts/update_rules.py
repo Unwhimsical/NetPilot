@@ -72,6 +72,12 @@ FORCE_PROXY_DOMAINS = [
     # Siri / Apple Intelligence
     "siri.apple.com",
     "guzzoni.apple.com",
+    "smoot.apple.com",
+    "dejavu.apple.com",
+    "sequoia.apple.com",
+    "apple-relay.apple.com",
+    "api-siri-prod.apple.com",
+    "siri-common.apple.com",
 ]
 
 SENSITIVE_KEYWORDS = [
@@ -1339,6 +1345,7 @@ def main():
             f"# 直连规则总数: {len(sorted_direct_rules)}",
             "[Rule]"
         ]
+        direct_parts.append("\n".join(f"DOMAIN-SUFFIX,{d},PROXY" for d in FORCE_PROXY_DOMAINS))
         direct_parts.append("\n".join(sorted_direct_rules))
         direct_parts.append("GEOIP,CN,DIRECT")
         direct_module = "\n\n".join(direct_parts) + "\n"
@@ -1738,6 +1745,7 @@ def main():
                 f"# 直连规则总数: {len(sorted_direct_rules)}",
                 "[Rule]"
             ]
+            direct_parts.append("\n".join(f"DOMAIN-SUFFIX,{d},PROXY" for d in FORCE_PROXY_DOMAINS))
             direct_parts.append("\n".join(sorted_direct_rules))
             direct_parts.append("GEOIP,CN,DIRECT")
             direct_module = "\n\n".join(direct_parts) + "\n"

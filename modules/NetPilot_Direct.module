@@ -10,6 +10,14 @@
 
 [Rule]
 
+DOMAIN-SUFFIX,siri.apple.com,PROXY
+DOMAIN-SUFFIX,guzzoni.apple.com,PROXY
+DOMAIN-SUFFIX,smoot.apple.com,PROXY
+DOMAIN-SUFFIX,dejavu.apple.com,PROXY
+DOMAIN-SUFFIX,sequoia.apple.com,PROXY
+DOMAIN-SUFFIX,apple-relay.apple.com,PROXY
+DOMAIN-SUFFIX,api-siri-prod.apple.com,PROXY
+DOMAIN-SUFFIX,siri-common.apple.com,PROXY
 DOMAIN,2mdn-cn.net,DIRECT
 DOMAIN,2mdn.net,DIRECT
 DOMAIN,a1.mzstatic.com,DIRECT
