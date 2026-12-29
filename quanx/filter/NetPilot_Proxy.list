@@ -1,5 +1,5 @@
 # NetPilot 代理过滤器（proxy）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48838
+# 条目数：48857
 host, 1password.drift.click, proxy
 host, a4e8s8k3.map2.ssl.hwcdn.net, proxy
 host, adobeereg.com, proxy
@@ -98,7 +98,6 @@ host, rsshub.rssforever.com, proxy
 host, rsshub.umzzz.com, proxy
 host, rsshub.woodland.cafe, proxy
 host, rsshub2.asailor.org, proxy
-host, self.events.data.microsoft.com, proxy
 host, sequoia.apple.com, proxy
 host, siri-common.apple.com, proxy
 host, stdtime.gov.hk, proxy
@@ -2607,6 +2606,7 @@ host-suffix, adventuresbydisney.com, proxy
 host-suffix, advertfan.com, proxy
 host-suffix, advertisercommunity.com, proxy
 host-suffix, advertiserscommunity.com, proxy
+host-suffix, advertising.apple.com, proxy
 host-suffix, advocate.com, proxy
 host-suffix, adwords-community.com, proxy
 host-suffix, adwords.com, proxy
@@ -3868,6 +3868,7 @@ host-suffix, apat1989.org, proxy
 host-suffix, apcor.com.ar, proxy
 host-suffix, apexlegends.com, proxy
 host-suffix, apexprint.com.hk, proxy
+host-suffix, api-adservices.apple.com, proxy
 host-suffix, api-extractor.com, proxy
 host-suffix, api-hy.blueredrss.org, proxy
 host-suffix, api-iot-dev.eu-de.mybluemix.net, proxy
@@ -11057,6 +11058,7 @@ host-suffix, data-vocabulary.org, proxy
 host-suffix, data.agingames.com, proxy
 host-suffix, data.com, proxy
 host-suffix, data.itatao.com, proxy
+host-suffix, data.microsoft.com, proxy
 host-suffix, data18.com, proxy
 host-suffix, dataannotation.tech, proxy
 host-suffix, databank.ru, proxy
@@ -20027,6 +20029,8 @@ host-suffix, i999.tv, proxy
 host-suffix, i999.work, proxy
 host-suffix, iaablog.com, proxy
 host-suffix, iacg.rip, proxy
+host-suffix, iad.apple.com, proxy
+host-suffix, iadsdk.apple.com, proxy
 host-suffix, iafd.com, proxy
 host-suffix, iam.soy, proxy
 host-suffix, iamakamai.com, proxy
@@ -27886,7 +27890,6 @@ host-suffix, news.com.au, proxy
 host-suffix, news.gallup.com, proxy
 host-suffix, news.godsdirectcontact.net, proxy
 host-suffix, news.housefun.com.tw, proxy
-host-suffix, news.iadsdk.apple.com, proxy
 host-suffix, news.kcij.org, proxy
 host-suffix, news.laborinfocn.com, proxy
 host-suffix, news.livedoor.com, proxy
@@ -36239,6 +36242,7 @@ host-suffix, steezylist.com, proxy
 host-suffix, steffen-oliver.de, proxy
 host-suffix, steganos.com, proxy
 host-suffix, steganos.net, proxy
+host-suffix, stel.com, proxy
 host-suffix, stellar.org, proxy
 host-suffix, stellarterm.com, proxy
 host-suffix, stellasora.global, proxy
@@ -37159,6 +37163,7 @@ host-suffix, teleindex.net, proxy
 host-suffix, telekom.com, proxy
 host-suffix, telekom.de, proxy
 host-suffix, telemetr.io, proxy
+host-suffix, telemetry.microsoft.com, proxy
 host-suffix, telemundo.com, proxy
 host-suffix, telerik.com, proxy
 host-suffix, telesco.pe, proxy
@@ -39630,6 +39635,7 @@ host-suffix, v2club.cc, proxy
 host-suffix, v2cross.com, proxy
 host-suffix, v2ex.co, proxy
 host-suffix, v2ex.com, proxy
+host-suffix, v2ex.pro, proxy
 host-suffix, v2fly.org, proxy
 host-suffix, v2movie.de, proxy
 host-suffix, v2no.com, proxy
@@ -40761,7 +40767,6 @@ host-suffix, von.gov.ng, proxy
 host-suffix, voncop.tk, proxy
 host-suffix, vondy.com, proxy
 host-suffix, voohk.com, proxy
-host-suffix, vortex.data.microsoft.com, proxy
 host-suffix, vortexmachining.com, proxy
 host-suffix, vos.org.tw, proxy
 host-suffix, vostfree.ws, proxy
@@ -47964,11 +47969,16 @@ host-suffix, youtube.co.hu, proxy
 host-suffix, youtube.co.id, proxy
 host-suffix, youtube.co.il, proxy
 host-suffix, youtube.co.in, proxy
+host-suffix, youtube.co.it, proxy
 host-suffix, youtube.co.jp, proxy
 host-suffix, youtube.co.ke, proxy
 host-suffix, youtube.co.kr, proxy
 host-suffix, youtube.co.ma, proxy
+host-suffix, youtube.co.me, proxy
+host-suffix, youtube.co.ni, proxy
+host-suffix, youtube.co.nl, proxy
 host-suffix, youtube.co.nz, proxy
+host-suffix, youtube.co.rs, proxy
 host-suffix, youtube.co.th, proxy
 host-suffix, youtube.co.tz, proxy
 host-suffix, youtube.co.ug, proxy
@@ -47986,6 +47996,7 @@ host-suffix, youtube.com.bo, proxy
 host-suffix, youtube.com.br, proxy
 host-suffix, youtube.com.by, proxy
 host-suffix, youtube.com.co, proxy
+host-suffix, youtube.com.cy, proxy
 host-suffix, youtube.com.do, proxy
 host-suffix, youtube.com.ec, proxy
 host-suffix, youtube.com.ee, proxy
@@ -47999,6 +48010,7 @@ host-suffix, youtube.com.hn, proxy
 host-suffix, youtube.com.hr, proxy
 host-suffix, youtube.com.jm, proxy
 host-suffix, youtube.com.jo, proxy
+host-suffix, youtube.com.kh, proxy
 host-suffix, youtube.com.kw, proxy
 host-suffix, youtube.com.lb, proxy
 host-suffix, youtube.com.lv, proxy
@@ -48031,6 +48043,7 @@ host-suffix, youtube.cr, proxy
 host-suffix, youtube.cz, proxy
 host-suffix, youtube.de, proxy
 host-suffix, youtube.dk, proxy
+host-suffix, youtube.ec, proxy
 host-suffix, youtube.ee, proxy
 host-suffix, youtube.es, proxy
 host-suffix, youtube.fi, proxy
@@ -48039,8 +48052,10 @@ host-suffix, youtube.ge, proxy
 host-suffix, youtube.gr, proxy
 host-suffix, youtube.gt, proxy
 host-suffix, youtube.hk, proxy
+host-suffix, youtube.hn, proxy
 host-suffix, youtube.hr, proxy
 host-suffix, youtube.hu, proxy
+host-suffix, youtube.id, proxy
 host-suffix, youtube.ie, proxy
 host-suffix, youtube.in, proxy
 host-suffix, youtube.iq, proxy
@@ -48051,6 +48066,7 @@ host-suffix, youtube.jp, proxy
 host-suffix, youtube.kr, proxy
 host-suffix, youtube.kz, proxy
 host-suffix, youtube.la, proxy
+host-suffix, youtube.li, proxy
 host-suffix, youtube.lk, proxy
 host-suffix, youtube.lt, proxy
 host-suffix, youtube.lu, proxy
@@ -48094,6 +48110,7 @@ host-suffix, youtube.uy, proxy
 host-suffix, youtube.vn, proxy
 host-suffix, youtube2mp3.net, proxy
 host-suffix, youtube4kdownloader.com, proxy
+host-suffix, youtubebrandcast.com, proxy
 host-suffix, youtubecisco.com, proxy
 host-suffix, youtubedownloader.com, proxy
 host-suffix, youtubeeducation.com, proxy
@@ -48110,9 +48127,11 @@ host-suffix, youtubekids.com, proxy
 host-suffix, youtubelike.com, proxy
 host-suffix, youtubemobilesupport.com, proxy
 host-suffix, youtubemp3.scriptscraft.com, proxy
+host-suffix, youtubemusic.com, proxy
 host-suffix, youtubenuker.lol, proxy
 host-suffix, youtuberepeater.com, proxy
 host-suffix, youtubers.me, proxy
+host-suffix, youtubetv.com, proxy
 host-suffix, youtubeunblocked.com, proxy
 host-suffix, youtufab.cc, proxy
 host-suffix, youversion.com, proxy
