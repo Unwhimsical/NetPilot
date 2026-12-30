@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48857
+# 条目数：48861
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -20948,6 +20948,7 @@ payload:
   - 'DOMAIN-SUFFIX,instructure.com'
   - 'DOMAIN-SUFFIX,insuedthueringen.de'
   - 'DOMAIN-SUFFIX,insuyo.xyz'
+  - 'DOMAIN-SUFFIX,int-azure-api.net'
   - 'DOMAIN-SUFFIX,intagram.com'
   - 'DOMAIN-SUFFIX,intagrm.com'
   - 'DOMAIN-SUFFIX,intc.com'
@@ -32985,6 +32986,7 @@ payload:
   - 'DOMAIN-SUFFIX,registercitizen.com'
   - 'DOMAIN-SUFFIX,registerhulu.com'
   - 'DOMAIN-SUFFIX,registeridm.com'
+  - 'DOMAIN-SUFFIX,regprivate.ru'
   - 'DOMAIN-SUFFIX,rei5.cleansite.us'
   - 'DOMAIN-SUFFIX,reifporn.de'
   - 'DOMAIN-SUFFIX,reimu.net'
@@ -36147,6 +36149,7 @@ payload:
   - 'DOMAIN-SUFFIX,starott.com'
   - 'DOMAIN-SUFFIX,starp2p.com'
   - 'DOMAIN-SUFFIX,starplus.com'
+  - 'DOMAIN-SUFFIX,starrails.com'
   - 'DOMAIN-SUFFIX,starryai.com'
   - 'DOMAIN-SUFFIX,starship-ent.com'
   - 'DOMAIN-SUFFIX,starsze.icu'
@@ -41849,6 +41852,7 @@ payload:
   - 'DOMAIN-SUFFIX,windowbroughtcarry.com'
   - 'DOMAIN-SUFFIX,windows'
   - 'DOMAIN-SUFFIX,windows-int.net'
+  - 'DOMAIN-SUFFIX,windows-ppe.net'
   - 'DOMAIN-SUFFIX,windows.com'
   - 'DOMAIN-SUFFIX,windows.net'
   - 'DOMAIN-SUFFIX,windows.nl'
