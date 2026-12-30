@@ -1,12 +1,12 @@
 #!name=NetPilot Direct
 
-#!desc=直连规则总数: 111390
+#!desc=直连规则总数: 111404
 
 # 描述：国内直连规则，自动更新
 
-# 更新时间: 2026-12-30 06:06:42 北京时间
+# 更新时间: 2026-12-30 19:31:46 北京时间
 
-# 直连规则总数: 111390
+# 直连规则总数: 111404
 
 [Rule]
 
@@ -11881,6 +11881,10 @@ DOMAIN-SUFFIX,allptt.com,DIRECT
 DOMAIN-SUFFIX,allrace.com,DIRECT
 DOMAIN-SUFFIX,allred.vip,DIRECT
 DOMAIN-SUFFIX,allsafeip.com,DIRECT
+DOMAIN-SUFFIX,allsaints.group,DIRECT
+DOMAIN-SUFFIX,allsaints.site,DIRECT
+DOMAIN-SUFFIX,allsaints.tv,DIRECT
+DOMAIN-SUFFIX,allsaintsm.com,DIRECT
 DOMAIN-SUFFIX,allsaintsmusic.com,DIRECT
 DOMAIN-SUFFIX,allschool.com,DIRECT
 DOMAIN-SUFFIX,allschoolcdn.com,DIRECT
@@ -13150,6 +13154,9 @@ DOMAIN-SUFFIX,aso100.com,DIRECT
 DOMAIN-SUFFIX,aso114.com,DIRECT
 DOMAIN-SUFFIX,aso120.com,DIRECT
 DOMAIN-SUFFIX,asoasm.com,DIRECT
+DOMAIN-SUFFIX,asofme.com,DIRECT
+DOMAIN-SUFFIX,asofone.com,DIRECT
+DOMAIN-SUFFIX,asofone.xyz,DIRECT
 DOMAIN-SUFFIX,asp168.com,DIRECT
 DOMAIN-SUFFIX,asp300.com,DIRECT
 DOMAIN-SUFFIX,asp300.net,DIRECT
@@ -13937,6 +13944,7 @@ DOMAIN-SUFFIX,baiduwebgame.com,DIRECT
 DOMAIN-SUFFIX,baiduxiaodai.com,DIRECT
 DOMAIN-SUFFIX,baiduxiaoshuo.com,DIRECT
 DOMAIN-SUFFIX,baiduyangguang.org,DIRECT
+DOMAIN-SUFFIX,baiduyijian.com,DIRECT
 DOMAIN-SUFFIX,baiduyun.com,DIRECT
 DOMAIN-SUFFIX,baiduyun.wiki,DIRECT
 DOMAIN-SUFFIX,baiduyuncdn.com,DIRECT
@@ -19519,6 +19527,7 @@ DOMAIN-SUFFIX,cddq120.com,DIRECT
 DOMAIN-SUFFIX,cddscj.com,DIRECT
 DOMAIN-SUFFIX,cddsgk.com,DIRECT
 DOMAIN-SUFFIX,cddwlkj.com,DIRECT
+DOMAIN-SUFFIX,cddyjy.com,DIRECT
 DOMAIN-SUFFIX,cde-os.com,DIRECT
 DOMAIN-SUFFIX,cdea4d2cb10261.beer,DIRECT
 DOMAIN-SUFFIX,cdeaa.com,DIRECT
@@ -20269,6 +20278,7 @@ DOMAIN-SUFFIX,cgreentown.com,DIRECT
 DOMAIN-SUFFIX,cgris.net,DIRECT
 DOMAIN-SUFFIX,cgrpark.com,DIRECT
 DOMAIN-SUFFIX,cgrzzl.com,DIRECT
+DOMAIN-SUFFIX,cgsan.com,DIRECT
 DOMAIN-SUFFIX,cgsec.com,DIRECT
 DOMAIN-SUFFIX,cgsfusion.com,DIRECT
 DOMAIN-SUFFIX,cgsoft.net,DIRECT
@@ -26766,6 +26776,7 @@ DOMAIN-SUFFIX,cyrx.com,DIRECT
 DOMAIN-SUFFIX,cys.world,DIRECT
 DOMAIN-SUFFIX,cysq.com,DIRECT
 DOMAIN-SUFFIX,cystool.com,DIRECT
+DOMAIN-SUFFIX,cysuo.com,DIRECT
 DOMAIN-SUFFIX,cyswkj.com,DIRECT
 DOMAIN-SUFFIX,cyswxa.com,DIRECT
 DOMAIN-SUFFIX,cysy-cn.com,DIRECT
@@ -30059,6 +30070,7 @@ DOMAIN-SUFFIX,doubaninfo.com,DIRECT
 DOMAIN-SUFFIX,doubanio.com,DIRECT
 DOMAIN-SUFFIX,doubao-dev.com,DIRECT
 DOMAIN-SUFFIX,doubao.com,DIRECT
+DOMAIN-SUFFIX,doubao.link,DIRECT
 DOMAIN-SUFFIX,doubaoapps.com,DIRECT
 DOMAIN-SUFFIX,doubaocdn.com,DIRECT
 DOMAIN-SUFFIX,doubaozhidao.com,DIRECT
@@ -57298,6 +57310,7 @@ DOMAIN-SUFFIX,kdcloud.com,DIRECT
 DOMAIN-SUFFIX,kdclub.net,DIRECT
 DOMAIN-SUFFIX,kdcnu.com,DIRECT
 DOMAIN-SUFFIX,kdf.ink,DIRECT
+DOMAIN-SUFFIX,kdgalaxy.com,DIRECT
 DOMAIN-SUFFIX,kdgcsoft.com,DIRECT
 DOMAIN-SUFFIX,kdhaf.com,DIRECT
 DOMAIN-SUFFIX,kdhj-edu.net,DIRECT
@@ -74098,6 +74111,7 @@ DOMAIN-SUFFIX,qianwa.com,DIRECT
 DOMAIN-SUFFIX,qianwanku.com,DIRECT
 DOMAIN-SUFFIX,qianwen.com,DIRECT
 DOMAIN-SUFFIX,qianwenai.com,DIRECT
+DOMAIN-SUFFIX,qianwenaiapi.com,DIRECT
 DOMAIN-SUFFIX,qianxiangbank.com,DIRECT
 DOMAIN-SUFFIX,qianxibj.net,DIRECT
 DOMAIN-SUFFIX,qianximiye.com,DIRECT
@@ -84248,7 +84262,6 @@ DOMAIN-SUFFIX,starooo.com,DIRECT
 DOMAIN-SUFFIX,starpainters.net,DIRECT
 DOMAIN-SUFFIX,starpiao.com,DIRECT
 DOMAIN-SUFFIX,starplaylet.com,DIRECT
-DOMAIN-SUFFIX,starrails.com,DIRECT
 DOMAIN-SUFFIX,starrevs.com,DIRECT
 DOMAIN-SUFFIX,starrockinvest.com,DIRECT
 DOMAIN-SUFFIX,starrtc.com,DIRECT
@@ -87689,6 +87702,7 @@ DOMAIN-SUFFIX,tencentcloudga030.net,DIRECT
 DOMAIN-SUFFIX,tencentcloudipv6.com,DIRECT
 DOMAIN-SUFFIX,tencentcloudlab.com,DIRECT
 DOMAIN-SUFFIX,tencentcloudlive.com,DIRECT
+DOMAIN-SUFFIX,tencentcloudmaas.com,DIRECT
 DOMAIN-SUFFIX,tencentcloudmarket.com,DIRECT
 DOMAIN-SUFFIX,tencentcloudmq.com,DIRECT
 DOMAIN-SUFFIX,tencentcloudns.com,DIRECT
