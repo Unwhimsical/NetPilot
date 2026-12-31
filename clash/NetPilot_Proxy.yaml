@@ -1,5 +1,5 @@
 # NetPilot 代理规则集（PROXY）（由 Shadowrocket 模块自动转换，源更新后自动同步，请勿手动编辑）
-# 条目数：48861
+# 条目数：48868
 payload:
   - 'DOMAIN,1password.drift.click'
   - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
@@ -2511,6 +2511,7 @@ payload:
   - 'DOMAIN-SUFFIX,ads-twitter.com'
   - 'DOMAIN-SUFFIX,ads.com.vn'
   - 'DOMAIN-SUFFIX,adsadvisor.io'
+  - 'DOMAIN-SUFFIX,adsbygoogle.com'
   - 'DOMAIN-SUFFIX,adseek.site'
   - 'DOMAIN-SUFFIX,adsense.com'
   - 'DOMAIN-SUFFIX,adsensecustomsearchads.com'
@@ -7063,6 +7064,7 @@ payload:
   - 'DOMAIN-SUFFIX,blurb.com'
   - 'DOMAIN-SUFFIX,blylq.buzz'
   - 'DOMAIN-SUFFIX,blz-contentstack.com'
+  - 'DOMAIN-SUFFIX,blzstatic.com'
   - 'DOMAIN-SUFFIX,bm-bank.ru'
   - 'DOMAIN-SUFFIX,bm10000.com'
   - 'DOMAIN-SUFFIX,bm1105.com'
@@ -28849,6 +28851,7 @@ payload:
   - 'DOMAIN-SUFFIX,nudelive.com'
   - 'DOMAIN-SUFFIX,nudematurewomenpics.com'
   - 'DOMAIN-SUFFIX,nudemilfporn.com'
+  - 'DOMAIN-SUFFIX,nudeov.com'
   - 'DOMAIN-SUFFIX,nudes7.com'
   - 'DOMAIN-SUFFIX,nudesexphotos.com'
   - 'DOMAIN-SUFFIX,nudespree.com'
@@ -31903,6 +31906,7 @@ payload:
   - 'DOMAIN-SUFFIX,prostores.com'
   - 'DOMAIN-SUFFIX,prostudiobeatscybersale.com'
   - 'DOMAIN-SUFFIX,prothots.com'
+  - 'DOMAIN-SUFFIX,protobuf.dev'
   - 'DOMAIN-SUFFIX,proton.ch'
   - 'DOMAIN-SUFFIX,proton.me'
   - 'DOMAIN-SUFFIX,protondb.com'
@@ -34068,6 +34072,7 @@ payload:
   - 'DOMAIN-SUFFIX,scri.siena.edu'
   - 'DOMAIN-SUFFIX,scribblediffusion.com'
   - 'DOMAIN-SUFFIX,scribd.com'
+  - 'DOMAIN-SUFFIX,scriptcat.org'
   - 'DOMAIN-SUFFIX,scripts-for-ucoz.ru'
   - 'DOMAIN-SUFFIX,scriptspot.com'
   - 'DOMAIN-SUFFIX,scrolller.com'
@@ -40526,6 +40531,7 @@ payload:
   - 'DOMAIN-SUFFIX,vmwxw.com'
   - 'DOMAIN-SUFFIX,vn608.vip'
   - 'DOMAIN-SUFFIX,vnanchoi.ca'
+  - 'DOMAIN-SUFFIX,vneshtbank.ru'
   - 'DOMAIN-SUFFIX,vnet.link'
   - 'DOMAIN-SUFFIX,vnexplorer.net'
   - 'DOMAIN-SUFFIX,vnil.de'
@@ -42077,6 +42083,7 @@ payload:
   - 'DOMAIN-SUFFIX,work2icu.org'
   - 'DOMAIN-SUFFIX,workatruna.com'
   - 'DOMAIN-SUFFIX,workbenchdata.com'
+  - 'DOMAIN-SUFFIX,workbuddy.ai'
   - 'DOMAIN-SUFFIX,workerempowerment.org'
   - 'DOMAIN-SUFFIX,workers.dev'
   - 'DOMAIN-SUFFIX,worklab.com.ar'
